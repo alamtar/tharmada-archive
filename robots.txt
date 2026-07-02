@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://najdarchive.github.io/tharmada-archive/sitemap.xml
