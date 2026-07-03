@@ -17,6 +17,11 @@
   </url>
 
   <url>
+    <loc>https://najdarchive.github.io/tharmada-archive/faq.html</loc>
+    <priority>0.95</priority>
+  </url>
+
+  <url>
     <loc>https://najdarchive.github.io/tharmada-archive/people.html</loc>
     <priority>0.9</priority>
   </url>
