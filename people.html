@@ -3,8 +3,30 @@
 <head>
   <meta charset="utf-8">
   <title>الشخصيات التاريخية - أرشيف ثرمداء التاريخي</title>
-  <meta name="description" content="فهرس الشخصيات التاريخية المرتبطة بتاريخ ثرمداء في مصادر نجد، ويشمل أمراء ورؤساء بلد ثرمداء وقضاة وأعلامًا ورد ذكرهم في المصادر التاريخية والوثائق.">
+  <meta name="description" content="فهرس الشخصيات التاريخية المرتبطة بثرمداء والعناقر وأسرة العنقري، من الأمراء والرؤساء والعلماء والقضاة ورجال الدولة.">
+  <meta name="keywords" content="الشخصيات التاريخية، ثرمداء، العناقر، العنقري، أمراء ثرمداء، إبراهيم بن سليمان العنقري، بداح بن بشر العنقري، ريمان العنقري، عبدالله بن إبراهيم العنقري، عبدالرحمن بن أحمد العنقري">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "@id": "https://najdarchive.github.io/tharmada-archive/people.html",
+    "url": "https://najdarchive.github.io/tharmada-archive/people.html",
+    "name": "الشخصيات التاريخية",
+    "description": "فهرس الشخصيات التاريخية المرتبطة بثرمداء والعناقر وأسرة العنقري.",
+    "inLanguage": "ar",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "أرشيف ثرمداء التاريخي",
+      "url": "https://najdarchive.github.io/tharmada-archive/"
+    }
+  }
+  </script>
+
   <style>
+    * { box-sizing: border-box; }
+
     body {
       font-family: Tahoma, Arial, sans-serif;
       line-height: 1.9;
@@ -12,76 +34,178 @@
       background: #f7f4ee;
       color: #222;
     }
+
     header {
-      background: #2f241b;
+      background: linear-gradient(135deg, #2f241b, #4a3829);
       color: white;
-      padding: 35px;
+      padding: 42px 20px;
       text-align: center;
     }
+
     header h1 {
       color: white;
-      margin-bottom: 10px;
+      margin: 0 0 12px;
+      font-size: 34px;
+      line-height: 1.5;
     }
+
+    header p {
+      margin: 6px auto;
+      font-size: 18px;
+      max-width: 850px;
+    }
+
     nav {
       background: #e7dccb;
       padding: 12px;
       text-align: center;
+      border-bottom: 1px solid #d8cbb7;
     }
+
     nav a {
-      margin: 0 12px;
+      display: inline-block;
+      margin: 5px 8px;
       color: #2f241b;
       text-decoration: none;
       font-weight: bold;
+      background: #fffdf8;
+      padding: 7px 12px;
+      border-radius: 8px;
+      border: 1px solid #d8cbb7;
+      font-size: 15px;
     }
+
+    nav a:hover {
+      background: #f1eee8;
+      text-decoration: none;
+    }
+
     main {
-      max-width: 950px;
-      margin: 30px auto;
+      max-width: 1120px;
+      margin: 26px auto;
+      padding: 0 18px;
+    }
+
+    section {
       background: white;
-      padding: 30px;
-      border-radius: 10px;
+      padding: 26px;
+      border-radius: 12px;
+      margin-bottom: 22px;
+      border: 1px solid #e2d8c9;
     }
-    h1, h2, h3 {
+
+    h2 {
       color: #2f241b;
+      margin-top: 0;
+      font-size: 25px;
+      line-height: 1.6;
+      border-bottom: 2px solid #e7dccb;
+      padding-bottom: 8px;
     }
+
+    h3 {
+      color: #2f241b;
+      margin-top: 0;
+      line-height: 1.6;
+    }
+
+    p {
+      margin: 10px 0;
+      font-size: 17px;
+    }
+
     .intro {
       background: #f1eee8;
-      border-right: 5px solid #8b6f47;
-      padding: 16px;
-      margin: 20px 0;
-      border-radius: 6px;
-    }
-    .card {
-      border: 1px solid #ddd;
+      border-right: 6px solid #8b6f47;
       padding: 18px;
-      margin: 18px 0;
-      border-radius: 8px;
+      border-radius: 10px;
+      margin-top: 18px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 18px;
+    }
+
+    .card {
       background: #fffdf8;
+      border: 1px solid #ddd2c2;
+      padding: 18px;
+      border-radius: 12px;
+      min-height: 210px;
     }
+
     .card h3 {
-      margin-top: 0;
       margin-bottom: 8px;
+      font-size: 20px;
     }
-    .card a {
-      color: #2f241b;
-      text-decoration: none;
-      font-weight: bold;
+
+    .card p {
+      font-size: 16px;
+      color: #333;
     }
-    .card a:hover {
-      text-decoration: underline;
-    }
+
     .label {
       display: inline-block;
       background: #e7dccb;
       color: #2f241b;
       padding: 3px 9px;
-      border-radius: 5px;
-      font-size: 14px;
-      margin-bottom: 8px;
+      border-radius: 6px;
+      font-size: 13px;
+      margin-bottom: 10px;
+      font-weight: bold;
     }
+
+    .note {
+      background: #fff8e8;
+      border-right: 6px solid #c59b3b;
+      padding: 17px;
+      border-radius: 10px;
+      margin-top: 18px;
+    }
+
+    a {
+      color: #2f241b;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    a:hover { text-decoration: underline; }
+
     footer {
       text-align: center;
-      padding: 20px;
+      padding: 25px;
       color: #666;
+      font-size: 15px;
+    }
+
+    @media (max-width: 850px) {
+      header { padding: 32px 16px; }
+      header h1 { font-size: 26px; }
+      header p { font-size: 16px; }
+
+      nav a {
+        display: block;
+        margin: 7px auto;
+        max-width: 330px;
+      }
+
+      main {
+        margin: 18px auto;
+        padding: 0 12px;
+      }
+
+      section {
+        padding: 19px;
+        margin-bottom: 16px;
+      }
+
+      h2 { font-size: 21px; }
+      p { font-size: 16px; }
+      .grid { grid-template-columns: 1fr; }
+      .card { min-height: auto; }
     }
   </style>
 </head>
@@ -89,11 +213,13 @@
 
 <header>
   <h1>الشخصيات التاريخية</h1>
-  <p>فهرس الشخصيات المرتبطة بتاريخ ثرمداء في مصادر نجد والوثائق التاريخية.</p>
+  <p>فهرس لأعلام ثرمداء والعناقر وأسرة العنقري، من الأمراء والرؤساء والعلماء والقضاة ورجال الدولة.</p>
 </header>
 
 <nav>
   <a href="index.html">الرئيسية</a>
+  <a href="alangari-family-lineage.html">نسب العناقر</a>
+  <a href="faq.html">أسئلة شائعة</a>
   <a href="people.html">الشخصيات التاريخية</a>
   <a href="events.html">الوقائع والأحداث</a>
   <a href="documents.html">الوثائق التاريخية</a>
@@ -102,70 +228,148 @@
 
 <main>
 
-  <section class="intro">
-    <h2>عن هذا الفهرس</h2>
-    <p>
-      يجمع هذا الفهرس أسماء عدد من الشخصيات التاريخية المرتبطة بثرمداء، ممن ورد ذكرهم في مصادر نجد
-      أو في الوثائق التاريخية. ويشمل ذلك أمراء ورؤساء محليين وقضاة وأعلامًا ارتبطت أسماؤهم بتاريخ البلدة
-      وتسلسل الرئاسة والإمارة فيها.
-    </p>
+  <section>
+    <h2>تمهيد</h2>
+    <div class="intro">
+      <p>
+        تجمع هذه الصفحة الشخصيات التاريخية المرتبطة بتاريخ ثرمداء والعناقر وأسرة العنقري،
+        مع روابط إلى صفحات مستقلة لكل شخصية كلما توفرت مادة موثقة عنها.
+      </p>
+      <p>
+        ويشمل الفهرس أمراء ثرمداء ورؤساءها من العناقر، وعددًا من العلماء والقضاة ورجال الدولة
+        من أسرة العنقري.
+      </p>
+    </div>
   </section>
 
   <section>
-    <h2>فهرس الشخصيات</h2>
+    <h2>أمراء ورؤساء ثرمداء من العناقر</h2>
 
-    <div class="card">
-      <span class="label">قاضٍ شرعي</span>
-      <h3><a href="people/abdulrahman-bin-ahmad-alangari.html">الشيخ القاضي عبدالرحمن بن أحمد العنقري</a></h3>
+    <div class="grid">
+
+      <div class="card">
+        <span class="label">رئيس بلد ثرمداء</span>
+        <h3><a href="people/ibrahim-bin-sulayman-alangari.html">إبراهيم بن سليمان العنقري</a></h3>
+        <p>
+          من أبرز أمراء ثرمداء ورؤسائها في القرن الثاني عشر الهجري. ورد في المصادر أنه تولى
+          بعد وفاة بداح بن بشر، وورد وصفه برئيس بلد ثرمداء.
+        </p>
+      </div>
+
+      <div class="card">
+        <span class="label">أمير / شاعر</span>
+        <h3><a href="people/badah-bin-bishr-alangari.html">بداح بن بشر العنقري</a></h3>
+        <p>
+          من أمراء ثرمداء ورؤسائها، ومن أعلام العناقر. ورد ذكره في أخبار البلدة،
+          وورد خبر وفاته وتولي إبراهيم بن سليمان بعده.
+        </p>
+      </div>
+
+      <div class="card">
+        <span class="label">رئيس بلد ثرمداء</span>
+        <h3><a href="people/riman-alangari.html">ريمان بن إبراهيم العنقري</a></h3>
+        <p>
+          من رؤساء ثرمداء من العناقر، تولى بعد أخيه عبد الله بن إبراهيم،
+          وورد خبر مقتله في المصادر النجدية.
+        </p>
+      </div>
+
+      <div class="card">
+        <span class="label">رئيس بلد ثرمداء</span>
+        <h3><a href="people/abdullah-bin-ibrahim-alangari.html">عبد الله بن إبراهيم العنقري</a></h3>
+        <p>
+          من رؤساء ثرمداء من العناقر، وورد في المصادر خبر وفاته وتولي أخيه
+          ريمان بن إبراهيم بعده في البلدة.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <section>
+    <h2>العلماء والقضاة</h2>
+
+    <div class="grid">
+
+      <div class="card">
+        <span class="label">عالم / قاضٍ</span>
+        <h3>عبد الله بن عبد العزيز العنقري</h3>
+        <p>
+          الشيخ العلامة القاضي الفقيه عبد الله بن عبد العزيز العنقري، من كبار علماء نجد
+          وقضاتها، ومن أهم النصوص في نسب الأسرة ما أملاه في ترجمته عن نفسه.
+        </p>
+      </div>
+
+      <div class="card">
+        <span class="label">قاضٍ شرعي</span>
+        <h3><a href="people/abdulrahman-bin-ahmad-alangari.html">عبد الرحمن بن أحمد العنقري</a></h3>
+        <p>
+          قاضٍ شرعي من أسرة العنقري، وتضم صفحته وثائق وسيرة مختصرة وصورًا من المصادر
+          والوثائق المتعلقة به.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <section>
+    <h2>أعلام معاصرون من أسرة العنقري</h2>
+
+    <div class="grid">
+
+      <div class="card">
+        <span class="label">وزير وسفير سابق</span>
+        <h3>خالد بن محمد العنقري</h3>
+        <p>
+          معالي الدكتور خالد بن محمد العنقري، تولى وزارة الشؤون البلدية والقروية،
+          ثم وزارة التعليم العالي، وكان آخر عمل له سفيرًا للمملكة العربية السعودية في فرنسا.
+        </p>
+      </div>
+
+      <div class="card">
+        <span class="label">رئيس الديوان العام للمحاسبة</span>
+        <h3>حسام بن عبد المحسن العنقري</h3>
+        <p>
+          معالي الدكتور حسام بن عبد المحسن العنقري، من أعلام الأسرة في الإدارة والرقابة المالية،
+          ورئيس الديوان العام للمحاسبة.
+        </p>
+      </div>
+
+      <div class="card">
+        <span class="label">أمين مدينة الرياض سابقًا</span>
+        <h3>مساعد بن عبد الرحمن العنقري</h3>
+        <p>
+          معالي المهندس مساعد بن عبد الرحمن العنقري، تولى أمانة مدينة الرياض،
+          وكان عضوًا في مجلس الشورى.
+        </p>
+      </div>
+
+      <div class="card">
+        <span class="label">إدارة ودبلوماسية</span>
+        <h3>خالد بن مساعد الثاني العنقري</h3>
+        <p>
+          من الأسماء المعاصرة البارزة في العمل الإداري والدبلوماسي، ويرتبط نسبه
+          بسلسلة أمراء العناقر في ثرمداء.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <section>
+    <h2>صلة الشخصيات بصفحة النسب</h2>
+    <p>
+      لمعرفة الأصل العام للعناقر وأسرة العنقري، وبيان النسبة إلى بني سعد من تميم،
+      وذكر ثرمداء موطنًا تاريخيًا للأسرة، راجع:
+      <a href="alangari-family-lineage.html">صفحة نسب أسرة العنقري والعناقر</a>.
+    </p>
+
+    <div class="note">
       <p>
-        قاضٍ شرعي سعودي، وردت ترجمته في كتاب
-        <strong>التحقيق في علماء الحلوة وحوطة بني تميم ونعام والحريق</strong>،
-        وتضم صفحته نصوصًا مفرغة من المصدر، وصور الصفحات، ووثائق متعلقة بمسيرته الوظيفية ووفاته.
+        ستُضاف لاحقًا صفحات مستقلة لشخصيات أخرى من الأسرة، مع صور المصادر والوثائق
+        كلما توفرت المادة المناسبة.
       </p>
     </div>
-
-    <div class="card">
-      <span class="label">أمير / رئيس بلد ثرمداء</span>
-      <h3><a href="people/abdullah-bin-ibrahim-alangari.html">الأمير عبد الله بن إبراهيم بن خنيفر العنقري</a></h3>
-      <p>
-        من أمراء ورؤساء بلد ثرمداء من العناقر. ورد ذكره في كتاب
-        <strong>سوابق عنوان المجد في تاريخ نجد</strong> ضمن أحداث سنة 1081هـ،
-        كما ورد في <strong>خزانة التواريخ النجدية</strong> خبر وفاته سنة 1100هـ
-        وتولي أخيه الأمير ريمان بن إبراهيم بن خنيفر العنقري بعده في ثرمداء.
-      </p>
-    </div>
-
-    <div class="card">
-      <span class="label">أمير / رئيس بلد ثرمداء</span>
-      <h3><a href="people/riman-alangari.html">الأمير ريمان بن إبراهيم بن خنيفر العنقري</a></h3>
-      <p>
-        من أمراء ورؤساء بلد ثرمداء من العناقر. ورد ذكره في
-        <strong>خزانة التواريخ النجدية</strong> ضمن حوادث سنة 1100هـ،
-        حيث نص المصدر على توليه في ثرمداء بعد وفاة أخيه الأمير عبد الله بن إبراهيم بن خنيفر العنقري،
-        كما ورد خبر مقتله سنة 1116هـ بوصفه رئيس بلد ثرمداء.
-      </p>
-    </div>
-
-    <div class="card">
-      <span class="label">أمير / رئيس بلد ثرمداء</span>
-      <h3><a href="people/badah-bin-bishr-alangari.html">الأمير بداح بن بشر بن ناصر العنقري</a></h3>
-      <p>
-        من أمراء ورؤساء بلد ثرمداء من العناقر. ورد في
-        <strong>خزانة التواريخ النجدية</strong> خبر وفاته سنة 1136هـ،
-        وأن الأمير إبراهيم بن سليمان العنقري تولى بعده في ثرمداء.
-      </p>
-    </div>
-
-    <div class="card">
-      <span class="label">أمير / رئيس بلد ثرمداء</span>
-      <h3><a href="people/ibrahim-bin-sulayman-alangari.html">الأمير إبراهيم بن سليمان العنقري</a></h3>
-      <p>
-        من أمراء ورؤساء بلد ثرمداء من العناقر. ورد في
-        <strong>خزانة التواريخ النجدية</strong> أنه تولى في ثرمداء بعد وفاة
-        الأمير بداح بن بشر بن ناصر العنقري سنة 1136هـ، كما ورد وصفه برئيس بلد ثرمداء.
-      </p>
-    </div>
-
   </section>
 
 </main>
