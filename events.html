@@ -3,8 +3,30 @@
 <head>
   <meta charset="utf-8">
   <title>الوقائع والأحداث - أرشيف ثرمداء التاريخي</title>
-  <meta name="description" content="فهرس الوقائع والأحداث التاريخية المرتبطة بثرمداء في مصادر نجد، مع صور المصادر والنصوص المفرغة والتعليقات التوثيقية.">
+  <meta name="description" content="فهرس الوقائع والأحداث التاريخية المتعلقة بثرمداء والعناقر كما وردت في مصادر نجد.">
+  <meta name="keywords" content="وقائع ثرمداء، أحداث ثرمداء، تاريخ ثرمداء، العناقر، غارة العناقر، وباء ثرمداء، آل ناصر، آل إبراهيم، ثادق، وثيفية، حريملاء">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "@id": "https://najdarchive.github.io/tharmada-archive/events.html",
+    "url": "https://najdarchive.github.io/tharmada-archive/events.html",
+    "name": "الوقائع والأحداث",
+    "description": "فهرس الوقائع والأحداث التاريخية المتعلقة بثرمداء والعناقر كما وردت في مصادر نجد.",
+    "inLanguage": "ar",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "أرشيف ثرمداء التاريخي",
+      "url": "https://najdarchive.github.io/tharmada-archive/"
+    }
+  }
+  </script>
+
   <style>
+    * { box-sizing: border-box; }
+
     body {
       font-family: Tahoma, Arial, sans-serif;
       line-height: 1.9;
@@ -12,76 +34,178 @@
       background: #f7f4ee;
       color: #222;
     }
+
     header {
-      background: #2f241b;
+      background: linear-gradient(135deg, #2f241b, #4a3829);
       color: white;
-      padding: 35px;
+      padding: 42px 20px;
       text-align: center;
     }
+
     header h1 {
       color: white;
-      margin-bottom: 10px;
+      margin: 0 0 12px;
+      font-size: 34px;
+      line-height: 1.5;
     }
+
+    header p {
+      margin: 6px auto;
+      font-size: 18px;
+      max-width: 850px;
+    }
+
     nav {
       background: #e7dccb;
       padding: 12px;
       text-align: center;
+      border-bottom: 1px solid #d8cbb7;
     }
+
     nav a {
-      margin: 0 12px;
+      display: inline-block;
+      margin: 5px 8px;
       color: #2f241b;
       text-decoration: none;
       font-weight: bold;
+      background: #fffdf8;
+      padding: 7px 12px;
+      border-radius: 8px;
+      border: 1px solid #d8cbb7;
+      font-size: 15px;
     }
+
+    nav a:hover {
+      background: #f1eee8;
+      text-decoration: none;
+    }
+
     main {
-      max-width: 950px;
-      margin: 30px auto;
+      max-width: 1120px;
+      margin: 26px auto;
+      padding: 0 18px;
+    }
+
+    section {
       background: white;
-      padding: 30px;
-      border-radius: 10px;
+      padding: 26px;
+      border-radius: 12px;
+      margin-bottom: 22px;
+      border: 1px solid #e2d8c9;
     }
-    h1, h2, h3 {
+
+    h2 {
       color: #2f241b;
+      margin-top: 0;
+      font-size: 25px;
+      line-height: 1.6;
+      border-bottom: 2px solid #e7dccb;
+      padding-bottom: 8px;
     }
+
+    h3 {
+      color: #2f241b;
+      margin-top: 0;
+      line-height: 1.6;
+    }
+
+    p {
+      margin: 10px 0;
+      font-size: 17px;
+    }
+
     .intro {
       background: #f1eee8;
-      border-right: 5px solid #8b6f47;
-      padding: 16px;
-      margin: 20px 0;
-      border-radius: 6px;
-    }
-    .card {
-      border: 1px solid #ddd;
+      border-right: 6px solid #8b6f47;
       padding: 18px;
-      margin: 18px 0;
-      border-radius: 8px;
+      border-radius: 10px;
+      margin-top: 18px;
+    }
+
+    .timeline {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-top: 18px;
+    }
+
+    .event-card {
       background: #fffdf8;
+      border: 1px solid #ddd2c2;
+      padding: 18px;
+      border-radius: 12px;
+      min-height: 210px;
     }
-    .card h3 {
-      margin-top: 0;
+
+    .event-card h3 {
       margin-bottom: 8px;
+      font-size: 20px;
     }
-    .card a {
-      color: #2f241b;
-      text-decoration: none;
-      font-weight: bold;
+
+    .event-card p {
+      font-size: 16px;
+      color: #333;
     }
-    .card a:hover {
-      text-decoration: underline;
-    }
-    .label {
+
+    .year {
       display: inline-block;
       background: #e7dccb;
       color: #2f241b;
       padding: 3px 9px;
-      border-radius: 5px;
-      font-size: 14px;
-      margin-bottom: 8px;
+      border-radius: 6px;
+      font-size: 13px;
+      margin-bottom: 10px;
+      font-weight: bold;
     }
+
+    .note {
+      background: #fff8e8;
+      border-right: 6px solid #c59b3b;
+      padding: 17px;
+      border-radius: 10px;
+      margin-top: 18px;
+    }
+
+    a {
+      color: #2f241b;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    a:hover { text-decoration: underline; }
+
     footer {
       text-align: center;
-      padding: 20px;
+      padding: 25px;
       color: #666;
+      font-size: 15px;
+    }
+
+    @media (max-width: 850px) {
+      header { padding: 32px 16px; }
+      header h1 { font-size: 26px; }
+      header p { font-size: 16px; }
+
+      nav a {
+        display: block;
+        margin: 7px auto;
+        max-width: 330px;
+      }
+
+      main {
+        margin: 18px auto;
+        padding: 0 12px;
+      }
+
+      section {
+        padding: 19px;
+        margin-bottom: 16px;
+      }
+
+      h2 { font-size: 21px; }
+      p { font-size: 16px; }
+      .timeline { grid-template-columns: 1fr; }
+      .event-card { min-height: auto; }
     }
   </style>
 </head>
@@ -89,11 +213,13 @@
 
 <header>
   <h1>الوقائع والأحداث</h1>
-  <p>فهرس الوقائع التاريخية المرتبطة بثرمداء في مصادر نجد.</p>
+  <p>فهرس الوقائع التاريخية المتعلقة بثرمداء والعناقر كما وردت في مصادر نجد.</p>
 </header>
 
 <nav>
   <a href="index.html">الرئيسية</a>
+  <a href="alangari-family-lineage.html">نسب العناقر</a>
+  <a href="faq.html">أسئلة شائعة</a>
   <a href="people.html">الشخصيات التاريخية</a>
   <a href="events.html">الوقائع والأحداث</a>
   <a href="documents.html">الوثائق التاريخية</a>
@@ -102,77 +228,79 @@
 
 <main>
 
-  <section class="intro">
-    <h2>عن هذا الفهرس</h2>
-    <p>
-      يجمع هذا القسم الوقائع والأحداث التاريخية التي ورد فيها ذكر ثرمداء أو أهلها في مصادر نجد.
-      ويهدف إلى عرض النصوص التاريخية مع صور الصفحات وبيانات المصادر والتعليقات التوثيقية،
-      بما يساعد القارئ والباحث على تتبع أحداث البلدة وعلاقاتها بالبلدان والمواضع المجاورة
-      في سياقها التاريخي.
-    </p>
+  <section>
+    <h2>تمهيد</h2>
+    <div class="intro">
+      <p>
+        تجمع هذه الصفحة الوقائع والأحداث التي ورد فيها ذكر ثرمداء والعناقر في المصادر النجدية.
+        وتُعرض الأحداث هنا في صورة فهرس مرتب، مع روابط إلى صفحات مستقلة تتضمن النصوص والصور
+        والتعليقات التاريخية.
+      </p>
+      <p>
+        وتهدف هذه الصفحة إلى إبراز حضور ثرمداء والعناقر في أخبار نجد، وربط الوقائع بصفحات
+        الشخصيات والمصادر كلما أمكن.
+      </p>
+    </div>
   </section>
 
   <section>
-    <h2>فهرس الأحداث</h2>
+    <h2>الأحداث المفهرسة</h2>
 
-    <div class="card">
-      <span class="label">سنة 1095هـ</span>
-      <h3><a href="events/huraymila-raid-on-tharmada-1095h.html">غارة أهل حريملاء على أهل ثرمداء سنة 1095هـ</a></h3>
+    <div class="timeline">
+
+      <div class="event-card">
+        <span class="year">1095هـ</span>
+        <h3><a href="events/huraymila-raid-on-tharmada-1095h.html">غارة أهل حريملاء على ثرمداء</a></h3>
+        <p>
+          خبر ورد في مصادر نجد عن غارة أهل حريملاء على أهل ثرمداء، وذكر من قُتل من أهل البلدة.
+        </p>
+      </div>
+
+      <div class="event-card">
+        <span class="year">1119هـ</span>
+        <h3><a href="events/alangari-raid-on-wuthayfiyah-1119h.html">غارة العناقر أهل ثرمداء على وثيفية</a></h3>
+        <p>
+          خبر يذكر غارة العناقر أهل ثرمداء على وثيفية، كما ورد في مصادر نجد.
+        </p>
+      </div>
+
+      <div class="event-card">
+        <span class="year">1124هـ</span>
+        <h3><a href="events/plague-in-tharmada-1124h.html">وباء ثرمداء</a></h3>
+        <p>
+          صفحة توثق خبر الوباء الذي وقع في ثرمداء سنة 1124هـ، مع ضبط اسم البلدة
+          وتعليق منهجي على اختلاف الرسم في المصادر.
+        </p>
+      </div>
+
+      <div class="event-card">
+        <span class="year">1125هـ</span>
+        <h3><a href="events/al-ibrahim-thadiq-raid-on-al-nasser-tharmada-1125h.html">آل إبراهيم وأهل ثادق على آل ناصر في ثرمداء</a></h3>
+        <p>
+          خبر سطو آل إبراهيم العناقر وأهل ثادق على آل ناصر العناقر في ثرمداء، كما ورد في المصادر النجدية.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <section>
+    <h2>صلة الأحداث بتاريخ العناقر</h2>
+    <p>
+      لا تظهر العناقر في المصادر بوصفهم أسرة فقط، بل يرد ذكرهم في سياق الرئاسة والإمارة
+      والوقائع المحلية في ثرمداء والوشم وما حولهما.
+    </p>
+    <p>
+      ولذلك فإن قراءة هذه الوقائع تساعد على فهم الدور التاريخي للعناقر في ثرمداء، وصلتهم
+      بالأسر والبلدان المجاورة في نجد.
+    </p>
+
+    <div class="note">
       <p>
-        واقعة تاريخية وردت في <strong>خزانة التواريخ النجدية</strong>، في الجزء المشتمل على
-        <strong>تاريخ ابن عيسى</strong>، وتذكر غارة أهل حريملاء على أهل ثرمداء سنة 1095هـ،
-        وما ترتب عليها من مقتل عبدالله بن ذباح، وابن مسدر، وابن عون من أهل ثرمداء.
-      </p>
-      <p>
-        يوضح النص أن سبب الواقعة يعود إلى غارة سابقة لأهل ثرمداء على أهل حريملاء،
-        أخذوا فيها إبلًا لهم وقتلوا منهم رجالًا، مما يجعل النص شاهدًا مهمًا على طبيعة
-        النزاعات المحلية بين بلدان نجد في أواخر القرن الحادي عشر الهجري.
+        ستضاف لاحقًا أحداث أخرى مع صور المصادر والتفريغ النصي، وسيجري ربط كل حدث بالشخصيات
+        والأسر والبلدان ذات الصلة.
       </p>
     </div>
-
-    <div class="card">
-      <span class="label">سنة 1119هـ</span>
-      <h3><a href="events/alangari-raid-on-wuthayfiyah-1119h.html">غارة العناقر أهل ثرمداء على وثيفية سنة 1119هـ</a></h3>
-      <p>
-        واقعة تاريخية وردت في <strong>خزانة التواريخ النجدية</strong>، في الجزء المشتمل على
-        <strong>تاريخ ابن عيسى</strong>، وتذكر أن العناقر أهل ثرمداء أغاروا على وثيفية
-        سنة 1119هـ، وقتلوا من أهل وثيفية عدة رجال.
-      </p>
-      <p>
-        تأتي أهمية هذا النص من أنه يذكر ثرمداء من خلال أهلها العناقر، ويربطهم بواقعة
-        محددة في سياق أحداث نجد في أوائل القرن الثاني عشر الهجري. كما يرد الخبر في سياق
-        زمني قريب من خبر مقتل الأمير ريمان بن إبراهيم بن خنيفر العنقري سنة 1116هـ.
-      </p>
-    </div>
-
-    <div class="card">
-      <span class="label">سنة 1124هـ</span>
-      <h3><a href="events/plague-in-tharmada-1124h.html">وباء ثرمداء والقصب ورغبة والبير والعودة سنة 1124هـ</a></h3>
-      <p>
-        خبر تاريخي ورد في <strong>خزانة التواريخ النجدية</strong>، في الجزء المشتمل على
-        <strong>تاريخ ابن عيسى</strong>، ويذكر وقوع وباء في ثرمداء والقصب ورغبة والبير
-        والعودة سنة 1124هـ، مات فيه خلق كثير.
-      </p>
-      <p>
-        يربط المصدر هذا الوباء ببداية ما سماه <strong>أول سمدان القحط المشهور</strong>،
-        مما يجعل الخبر شاهدًا مهمًا على دخول ثرمداء ضمن سياق وبائي وقحطي واسع في نجد.
-      </p>
-    </div>
-
-    <div class="card">
-      <span class="label">سنة 1125هـ</span>
-      <h3><a href="events/al-ibrahim-thadiq-raid-on-al-nasser-tharmada-1125h.html">سطو آل إبراهيم العناقر وأهل ثادق على آل ناصر العناقر في ثرمداء سنة 1125هـ</a></h3>
-      <p>
-        واقعة تاريخية وردت في <strong>خزانة التواريخ النجدية</strong>، في الجزء المشتمل على
-        <strong>تاريخ ابن عيسى</strong>، وتذكر أن آل إبراهيم العناقر ومعهم أهل ثادق
-        سطوا على آل ناصر العناقر في ثرمداء سنة 1125هـ.
-      </p>
-      <p>
-        يذكر النص أنهم قتلوا من آل ناصر، ولم يحصلوا شيئًا، مما يجعل الخبر شاهدًا على
-        استمرار الاضطرابات والتحولات المحلية في ثرمداء في أوائل القرن الثاني عشر الهجري.
-      </p>
-    </div>
-
   </section>
 
 </main>
