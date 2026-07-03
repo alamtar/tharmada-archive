@@ -2,10 +2,68 @@
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="utf-8">
-  <title>أرشيف ثرمداء التاريخي</title>
-  <meta name="description" content="أرشيف رقمي لتاريخ ثرمداء والعناقر في مصادر نجد، يضم صفحات توثيقية عن نسب أسرة العنقري والعناقر، وأمراء ثرمداء، والوقائع التاريخية، والوثائق، والمصادر.">
-  <meta name="keywords" content="ثرمداء، تاريخ ثرمداء، العناقر، العنقري، نسب العنقري، نسب العناقر، إمارة ثرمداء، أمراء ثرمداء، العناقر أهل ثرمداء، تاريخ نجد، خزانة التواريخ النجدية، تاريخ ابن عيسى، أرشيف ثرمداء، العنقري السعدي التميمي، بني سعد، تميم">
+  <title>أرشيف ثرمداء التاريخي - تاريخ ثرمداء والعناقر</title>
+  <meta name="description" content="أرشيف رقمي لتاريخ ثرمداء والعناقر وأسرة العنقري، يضم صفحات توثيقية عن نسب العناقر، وأمراء ثرمداء، والوقائع التاريخية، والوثائق، والمصادر.">
+  <meta name="keywords" content="ثرمداء، تاريخ ثرمداء، العناقر، العنقري، نسب العنقري، نسب العناقر، العنقري وش يرجعون، وش نسب العنقري، من هم العناقر، إمارة ثرمداء، أمراء ثرمداء، العناقر أهل ثرمداء، بلاد الوشم، إقليم اليمامة، نجد، بني سعد، تميم، العنقري السعدي التميمي، آل معمر، آل أبو عليان، بريدة، العيينة، تاريخ نجد، خزانة التواريخ النجدية، تاريخ ابن عيسى، أرشيف ثرمداء">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": "https://najdarchive.github.io/tharmada-archive/",
+    "url": "https://najdarchive.github.io/tharmada-archive/",
+    "name": "أرشيف ثرمداء التاريخي",
+    "alternateName": [
+      "أرشيف ثرمداء",
+      "تاريخ ثرمداء والعناقر",
+      "أرشيف العناقر",
+      "أرشيف أسرة العنقري"
+    ],
+    "description": "أرشيف رقمي لتاريخ ثرمداء والعناقر وأسرة العنقري، يضم صفحات توثيقية عن نسب العناقر، وأمراء ثرمداء، والوقائع التاريخية، والوثائق، والمصادر.",
+    "inLanguage": "ar",
+    "about": [
+      {
+        "@type": "Thing",
+        "name": "العناقر",
+        "description": "العناقر، ومفردهم عنقري، أسرة نجدية متحضرة من بني سعد بن زيد مناة من تميم، وموطنهم التاريخي ثرمداء في بلاد الوشم، في إقليم اليمامة، من نجد."
+      },
+      {
+        "@type": "Thing",
+        "name": "أسرة العنقري",
+        "alternateName": [
+          "العنقري",
+          "العناقر",
+          "العنقري السعدي التميمي"
+        ],
+        "description": "أسرة العنقري هي الاسم المعروف اليوم للعناقر أهل ثرمداء، ويرجعون إلى بني سعد بن زيد مناة من تميم."
+      },
+      {
+        "@type": "Place",
+        "name": "ثرمداء",
+        "description": "ثرمداء بلدة تاريخية في بلاد الوشم، في إقليم اليمامة، من نجد، وهي الموطن التاريخي الأصيل للعناقر."
+      }
+    ],
+    "mainEntity": {
+      "@type": "Organization",
+      "@id": "https://najdarchive.github.io/tharmada-archive/alangari-family-lineage.html#alangari-family",
+      "name": "أسرة العنقري",
+      "alternateName": [
+        "العناقر",
+        "العنقري",
+        "العنقري السعدي التميمي"
+      ],
+      "description": "العناقر أهل ثرمداء هم الأصل التاريخي المعروف للعناقر، وهم الذين يعرفون اليوم باسم أسرة العنقري، وينتسبون إلى بني سعد بن زيد مناة من تميم."
+    }
+  }
+  </script>
+
   <style>
+    * {
+      box-sizing: border-box;
+    }
+
     body {
       font-family: Tahoma, Arial, sans-serif;
       line-height: 1.9;
@@ -13,101 +71,261 @@
       background: #f7f4ee;
       color: #222;
     }
+
     header {
-      background: #2f241b;
+      background: linear-gradient(135deg, #2f241b, #4a3829);
       color: white;
-      padding: 40px 25px;
+      padding: 42px 20px;
       text-align: center;
     }
+
     header h1 {
       color: white;
-      margin-bottom: 10px;
+      margin: 0 0 12px;
       font-size: 34px;
+      line-height: 1.5;
     }
+
     header p {
-      margin: 6px 0;
+      margin: 6px auto;
       font-size: 18px;
+      max-width: 850px;
     }
+
     nav {
       background: #e7dccb;
       padding: 12px;
       text-align: center;
+      border-bottom: 1px solid #d8cbb7;
+      position: sticky;
+      top: 0;
+      z-index: 10;
     }
+
     nav a {
-      margin: 0 10px;
+      display: inline-block;
+      margin: 5px 8px;
       color: #2f241b;
       text-decoration: none;
       font-weight: bold;
-    }
-    main {
-      max-width: 1000px;
-      margin: 30px auto;
-      background: white;
-      padding: 30px;
-      border-radius: 10px;
-    }
-    h1, h2, h3 {
-      color: #2f241b;
-    }
-    .intro {
-      background: #f1eee8;
-      border-right: 5px solid #8b6f47;
-      padding: 18px;
-      margin: 20px 0;
-      border-radius: 6px;
-    }
-    .section-box {
-      border: 1px solid #ddd;
-      padding: 20px;
-      margin: 22px 0;
-      border-radius: 8px;
       background: #fffdf8;
-    }
-    .card {
-      border: 1px solid #ddd;
-      padding: 16px;
-      margin: 14px 0;
+      padding: 7px 12px;
       border-radius: 8px;
-      background: #ffffff;
+      border: 1px solid #d8cbb7;
+      font-size: 15px;
     }
-    .card h3 {
-      margin-top: 0;
-      margin-bottom: 8px;
-    }
-    a {
-      color: #2f241b;
-      font-weight: bold;
+
+    nav a:hover {
+      background: #f1eee8;
       text-decoration: none;
     }
-    a:hover {
-      text-decoration: underline;
+
+    main {
+      max-width: 1120px;
+      margin: 26px auto;
+      padding: 0 18px;
     }
+
+    section {
+      background: white;
+      padding: 26px;
+      border-radius: 12px;
+      margin-bottom: 22px;
+      border: 1px solid #e2d8c9;
+    }
+
+    h2 {
+      color: #2f241b;
+      margin-top: 0;
+      font-size: 25px;
+      line-height: 1.6;
+      border-bottom: 2px solid #e7dccb;
+      padding-bottom: 8px;
+    }
+
+    h3 {
+      color: #2f241b;
+      margin-top: 0;
+      line-height: 1.6;
+    }
+
+    p {
+      margin: 10px 0;
+      font-size: 17px;
+    }
+
+    .hero-box {
+      background: #fffdf8;
+      border-right: 6px solid #8b6f47;
+      padding: 22px;
+      border-radius: 12px;
+      margin-top: 20px;
+    }
+
+    .answer-box {
+      background: #f1eee8;
+      border-right: 6px solid #8b6f47;
+      padding: 18px;
+      border-radius: 10px;
+      margin: 18px 0;
+      font-size: 18px;
+    }
+
+    .answer-box strong {
+      color: #2f241b;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 18px;
+    }
+
+    .card {
+      background: #fffdf8;
+      border: 1px solid #ddd2c2;
+      padding: 18px;
+      border-radius: 12px;
+      min-height: 170px;
+    }
+
+    .card h3 {
+      margin-bottom: 8px;
+      font-size: 20px;
+    }
+
+    .card p {
+      font-size: 16px;
+      color: #333;
+    }
+
+    .card a {
+      display: inline-block;
+      margin-top: 8px;
+    }
+
     .label {
       display: inline-block;
       background: #e7dccb;
       color: #2f241b;
       padding: 3px 9px;
-      border-radius: 5px;
-      font-size: 14px;
-      margin-bottom: 8px;
+      border-radius: 6px;
+      font-size: 13px;
+      margin-bottom: 10px;
+      font-weight: bold;
     }
-    .grid {
+
+    .quick-list {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
-      gap: 15px;
-      margin-top: 15px;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+      margin-top: 18px;
     }
+
+    .quick-item {
+      background: #fffdf8;
+      border: 1px solid #ddd2c2;
+      border-radius: 10px;
+      padding: 15px;
+    }
+
+    .quick-item strong {
+      color: #2f241b;
+    }
+
     .note {
       background: #fff8e8;
-      border-right: 5px solid #c59b3b;
-      padding: 15px;
-      margin: 20px 0;
-      border-radius: 6px;
+      border-right: 6px solid #c59b3b;
+      padding: 17px;
+      border-radius: 10px;
+      margin-top: 18px;
     }
+
+    .keywords {
+      background: #f7f4ee;
+      color: #444;
+      border: 1px solid #e2d8c9;
+      border-radius: 10px;
+      padding: 15px;
+      font-size: 15px;
+    }
+
+    a {
+      color: #2f241b;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
     footer {
       text-align: center;
-      padding: 20px;
+      padding: 25px;
       color: #666;
+      font-size: 15px;
+    }
+
+    @media (max-width: 850px) {
+      header {
+        padding: 32px 16px;
+      }
+
+      header h1 {
+        font-size: 26px;
+      }
+
+      header p {
+        font-size: 16px;
+      }
+
+      nav {
+        position: static;
+        padding: 10px 8px;
+      }
+
+      nav a {
+        display: block;
+        margin: 7px auto;
+        max-width: 330px;
+        font-size: 15px;
+      }
+
+      main {
+        margin: 18px auto;
+        padding: 0 12px;
+      }
+
+      section {
+        padding: 19px;
+        margin-bottom: 16px;
+      }
+
+      h2 {
+        font-size: 21px;
+      }
+
+      p {
+        font-size: 16px;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      .quick-list {
+        grid-template-columns: 1fr;
+      }
+
+      .card {
+        min-height: auto;
+      }
+
+      .answer-box {
+        font-size: 16px;
+      }
     }
   </style>
 </head>
@@ -115,13 +333,14 @@
 
 <header>
   <h1>أرشيف ثرمداء التاريخي</h1>
-  <p>أرشيف رقمي لتاريخ ثرمداء والعناقر في مصادر نجد.</p>
-  <p>توثيق للنسب، والشخصيات، والوقائع، والوثائق، والمصادر التاريخية.</p>
+  <p>أرشيف رقمي لتاريخ ثرمداء والعناقر وأسرة العنقري في مصادر نجد.</p>
+  <p>يوثق الأرشيف النسب، والأعلام، والأمراء، والوقائع، والوثائق، والمصادر التاريخية.</p>
 </header>
 
 <nav>
   <a href="index.html">الرئيسية</a>
   <a href="alangari-family-lineage.html">نسب العناقر</a>
+  <a href="faq.html">أسئلة شائعة</a>
   <a href="people.html">الشخصيات التاريخية</a>
   <a href="events.html">الوقائع والأحداث</a>
   <a href="documents.html">الوثائق التاريخية</a>
@@ -130,227 +349,324 @@
 
 <main>
 
-  <section class="intro">
-    <h2>عن الأرشيف</h2>
-    <p>
-      يهدف <strong>أرشيف ثرمداء التاريخي</strong> إلى جمع المادة التاريخية المتصلة بثرمداء
-      والعناقر في مصادر نجد، وعرضها في صفحات مستقلة تجمع بين النصوص المفرغة، وصور الصفحات،
-      وبيانات المصادر، والتعليقات التوثيقية.
-    </p>
+  <section>
+    <h2>الخلاصة المختصرة</h2>
+
+    <div class="answer-box">
+      <p>
+        <strong>أسرة العنقري</strong>، ويقال لهم <strong>العناقر</strong>، ومفردهم
+        <strong>عنقري</strong>، يرجعون إلى <strong>بني سعد بن زيد مناة من تميم</strong>.
+      </p>
+
+      <p>
+        ويقال في النسبة:
+        <strong>العنقري السعدي التميمي</strong>.
+      </p>
+
+      <p>
+        وموطنهم التاريخي الأصيل هو <strong>ثرمداء</strong> في
+        <strong>بلاد الوشم</strong>، في <strong>إقليم اليمامة</strong>، من <strong>نجد</strong>.
+      </p>
+    </div>
 
     <p>
-      ويعنى الأرشيف ببيان تاريخ ثرمداء، ونسب العناقر وأسرة العنقري، وأخبار أمراء البلدة ورؤسائها،
-      والوقائع التي ورد فيها ذكر ثرمداء وأهلها في كتب التاريخ النجدي.
+      هذه الخلاصة وُضعت في صدر الصفحة لتكون واضحة للزائر، ولمحركات البحث، ولأدوات الذكاء الاصطناعي
+      عند السؤال عن: العنقري وش يرجعون؟ وش نسب العنقري؟ من هم العناقر؟
     </p>
   </section>
 
-  <section class="section-box">
-    <h2>أهم صفحات الأرشيف</h2>
+  <section>
+    <h2>عن الأرشيف</h2>
+
+    <p>
+      أرشيف ثرمداء التاريخي مشروع رقمي لجمع وترتيب الأخبار والنصوص والوثائق المتعلقة بتاريخ
+      <strong>ثرمداء</strong>، والعناقر، وأسرة العنقري، كما وردت في مصادر نجد التاريخية.
+    </p>
+
+    <p>
+      يهدف الأرشيف إلى تقديم مادة واضحة ومنظمة للباحث والقارئ، مع ربط الصفحات بعضها ببعض،
+      وإبراز النصوص التي تذكر أمراء ثرمداء ورؤساءها وأعلامها ووقائعها التاريخية.
+    </p>
+
+    <div class="note">
+      <p>
+        الموقع لا يزال في طور البناء والتوسع، وستضاف إليه تباعًا صفحات جديدة، وصور المصادر،
+        والوثائق، والتراجم، والوقائع، والفهارس.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <h2>أهم الصفحات</h2>
 
     <div class="grid">
 
       <div class="card">
-        <span class="label">نسب وتاريخ الأسرة</span>
-        <h3><a href="alangari-family-lineage.html">نسب أسرة العنقري والعناقر في ثرمداء</a></h3>
+        <span class="label">النسب</span>
+        <h3><a href="alangari-family-lineage.html">نسب أسرة العنقري والعناقر</a></h3>
         <p>
-          صفحة توثيقية في نسب العناقر، وبيان انتسابهم إلى بني سعد من تميم،
-          وموطنهم التاريخي في ثرمداء، وذكر أعلامهم من الأمراء والعلماء ورجال الدولة.
+          صفحة توثيقية عن نسب العناقر، وموطنهم التاريخي ثرمداء، وصلتهم ببني سعد من تميم.
         </p>
       </div>
 
       <div class="card">
-        <span class="label">فهرس</span>
+        <span class="label">أسئلة شائعة</span>
+        <h3><a href="faq.html">العنقري وش يرجعون؟</a></h3>
+        <p>
+          إجابات مباشرة عن نسب العنقري، ومن هم العناقر، وعلاقتهم بآل معمر وآل أبو عليان.
+        </p>
+      </div>
+
+      <div class="card">
+        <span class="label">الشخصيات</span>
         <h3><a href="people.html">الشخصيات التاريخية</a></h3>
         <p>
-          فهرس لأمراء ورؤساء ثرمداء، والقضاة، والأعلام المرتبطين بتاريخ البلدة في المصادر التاريخية والوثائق.
+          فهرس لأعلام ثرمداء والعناقر، من الأمراء والرؤساء والعلماء والقضاة ورجال الدولة.
         </p>
       </div>
 
       <div class="card">
-        <span class="label">فهرس</span>
+        <span class="label">الأحداث</span>
         <h3><a href="events.html">الوقائع والأحداث</a></h3>
         <p>
-          فهرس للوقائع التاريخية التي ورد فيها ذكر ثرمداء أو أهلها، مع صور المصادر والنصوص المفرغة.
+          صفحات توثق أخبار ثرمداء والعناقر في الحوادث والوقائع التاريخية في مصادر نجد.
         </p>
       </div>
 
       <div class="card">
-        <span class="label">فهرس</span>
+        <span class="label">الوثائق</span>
         <h3><a href="documents.html">الوثائق التاريخية</a></h3>
         <p>
-          قسم مخصص للوثائق والصور والمستندات التاريخية المتعلقة بثرمداء وأعلامها.
+          قسم مخصص للوثائق والصور والسجلات المرتبطة بتاريخ الأسرة والبلدة.
         </p>
       </div>
 
       <div class="card">
-        <span class="label">فهرس</span>
+        <span class="label">المراجع</span>
         <h3><a href="sources.html">المصادر والمراجع</a></h3>
         <p>
-          قائمة بالمصادر والمراجع التي يعتمد عليها الأرشيف في توثيق تاريخ ثرمداء والعناقر.
+          فهرس بالمصادر المستخدمة في الأرشيف، مثل خزانة التواريخ النجدية وتاريخ ابن عيسى وغيرها.
         </p>
       </div>
 
     </div>
   </section>
 
-  <section class="section-box">
+  <section>
     <h2>نسب العناقر وموطنهم التاريخي</h2>
 
     <p>
-      العناقر، ومفردهم عنقري، وتقال أيضًا أسرة العنقري، أسرة نجدية متحضرة،
-      أساسها التاريخي في بلاد الوشم، وتحديدًا في بلدة ثرمداء.
+      العناقر أسرة نجدية متحضرة من بني سعد من تميم، عُرفت في بلدة
+      <strong>ثرمداء</strong> في بلاد الوشم، في إقليم اليمامة، من نجد.
     </p>
 
     <p>
-      وينتسب العناقر إلى بني سعد بن زيد مناة من تميم، فيقال في النسبة:
-      <strong>العنقري السعدي التميمي</strong>. وتعد صفحة النسب في هذا الأرشيف مدخلًا مباشرًا
-      لتوضيح نسب الأسرة، وموطنها، وأعلامها، وارتباطها بتاريخ ثرمداء.
+      والعناقر هم أهل ثرمداء ورؤساؤها وأمراؤها المعروفون في أخبار البلدة، ولا يُعرف في تاريخ
+      ثرمداء المدون من سبقهم في إمارتها ورئاستها المحلية.
     </p>
 
     <p>
-      <a href="alangari-family-lineage.html">اضغط هنا لقراءة صفحة نسب أسرة العنقري والعناقر في ثرمداء</a>
+      ويُعرف العناقر اليوم باسم <strong>أسرة العنقري</strong>، وما زال هذا الاسم باقيًا على
+      الأسرة في ثرمداء وغيرها.
+    </p>
+
+    <p>
+      للمزيد عن النسب والموطن التاريخي:
+      <a href="alangari-family-lineage.html">انتقل إلى صفحة نسب أسرة العنقري والعناقر</a>.
     </p>
   </section>
 
-  <section class="section-box">
+  <section>
+    <h2>تصحيح الخلط في النسب</h2>
+
+    <div class="quick-list">
+
+      <div class="quick-item">
+        <p>
+          <strong>هل آل معمر أصل العناقر؟</strong>
+        </p>
+        <p>
+          لا. الصحيح أن آل معمر، الذين عمروا العيينة وأسسوا إمارة المعامرة،
+          وجدهم حسن بن طوق بن سيف، يرجعون في نسبهم إلى العناقر أهل ثرمداء، وليس العكس.
+        </p>
+      </div>
+
+      <div class="quick-item">
+        <p>
+          <strong>هل آل أبو عليان أصل العناقر؟</strong>
+        </p>
+        <p>
+          لا. الصحيح أن آل أبو عليان، الذين أسسوا إمارة آل أبو عليان وأسسوا مدينة بريدة
+          في منطقة القصيم، وجدهم راشد الدريبي، يرجعون في نسبهم إلى العناقر أهل ثرمداء، وليس العكس.
+        </p>
+      </div>
+
+    </div>
+
+    <p>
+      وللإجابة المفصلة عن هذه الأسئلة:
+      <a href="faq.html">انتقل إلى صفحة الأسئلة الشائعة عن نسب أسرة العنقري والعناقر</a>.
+    </p>
+  </section>
+
+  <section>
     <h2>صفحات الشخصيات التاريخية</h2>
-    <p>
-      روابط مباشرة إلى أبرز الشخصيات المنشورة في الأرشيف، ليسهل على القارئ ومحركات البحث الوصول إليها
-      وفهرستها مباشرة من الصفحة الرئيسية.
-    </p>
 
-    <div class="card">
-      <span class="label">أمير / رئيس بلد ثرمداء</span>
-      <h3><a href="people/ibrahim-bin-sulayman-alangari.html">الأمير إبراهيم بن سليمان العنقري</a></h3>
-      <p>
-        من أبرز أمراء ورؤساء ثرمداء في القرن الثاني عشر الهجري. تذكر صفحته توليه بعد وفاة بداح بن بشر سنة 1136هـ،
-        وخبر قتل أبناء بداح سنة 1151هـ، ووفاته سنة 1181هـ بعد وفادته على الشيخ محمد بن عبدالوهاب والإمام عبدالعزيز بن محمد بن سعود.
-      </p>
-    </div>
+    <div class="grid">
 
-    <div class="card">
-      <span class="label">أمير / رئيس بلد ثرمداء</span>
-      <h3><a href="people/badah-bin-bishr-alangari.html">الأمير بداح بن بشر بن ناصر العنقري</a></h3>
-      <p>
-        من أمراء ورؤساء بلد ثرمداء من العناقر. ورد في خزانة التواريخ النجدية خبر وفاته سنة 1136هـ،
-        وأن الأمير إبراهيم بن سليمان العنقري تولى بعده في ثرمداء.
-      </p>
-    </div>
+      <div class="card">
+        <span class="label">رئيس بلد ثرمداء</span>
+        <h3><a href="people/ibrahim-bin-sulayman-alangari.html">إبراهيم بن سليمان العنقري</a></h3>
+        <p>
+          من أبرز أمراء ثرمداء ورؤسائها في القرن الثاني عشر الهجري، وورد وصفه برئيس بلد ثرمداء.
+        </p>
+      </div>
 
-    <div class="card">
-      <span class="label">أمير / رئيس بلد ثرمداء</span>
-      <h3><a href="people/riman-alangari.html">الأمير ريمان بن إبراهيم بن خنيفر العنقري</a></h3>
-      <p>
-        تولى ثرمداء بعد وفاة أخيه الأمير عبدالله بن إبراهيم بن خنيفر العنقري سنة 1100هـ،
-        ثم ورد خبر مقتله سنة 1116هـ بوصفه رئيس بلد ثرمداء.
-      </p>
-    </div>
+      <div class="card">
+        <span class="label">أمير وشاعر</span>
+        <h3><a href="people/badah-bin-bishr-alangari.html">بداح بن بشر العنقري</a></h3>
+        <p>
+          من أمراء ثرمداء ورؤسائها، وورد خبر وفاته وتولي إبراهيم بن سليمان بعده.
+        </p>
+      </div>
 
-    <div class="card">
-      <span class="label">أمير / رئيس بلد ثرمداء</span>
-      <h3><a href="people/abdullah-bin-ibrahim-alangari.html">الأمير عبدالله بن إبراهيم بن خنيفر العنقري</a></h3>
-      <p>
-        من رؤساء بلد ثرمداء من العناقر. ورد ذكره في سوابق عنوان المجد، كما ورد خبر وفاته سنة 1100هـ
-        وتولي أخيه ريمان بعده في خزانة التواريخ النجدية.
-      </p>
-    </div>
+      <div class="card">
+        <span class="label">رئيس بلد ثرمداء</span>
+        <h3><a href="people/riman-alangari.html">ريمان بن إبراهيم العنقري</a></h3>
+        <p>
+          من رؤساء ثرمداء، تولى بعد عبد الله بن إبراهيم، وورد خبر مقتله في المصادر النجدية.
+        </p>
+      </div>
 
-    <div class="card">
-      <span class="label">قاضٍ شرعي</span>
-      <h3><a href="people/abdulrahman-bin-ahmad-alangari.html">الشيخ القاضي عبدالرحمن بن أحمد العنقري</a></h3>
-      <p>
-        قاضٍ شرعي سعودي، تضم صفحته ترجمة من كتاب التحقيق في علماء الحلوة وحوطة بني تميم ونعام والحريق،
-        إضافة إلى وثائق متعلقة بمسيرته ووفاته.
-      </p>
+      <div class="card">
+        <span class="label">رئيس بلد ثرمداء</span>
+        <h3><a href="people/abdullah-bin-ibrahim-alangari.html">عبد الله بن إبراهيم العنقري</a></h3>
+        <p>
+          من رؤساء ثرمداء من العناقر، ورد ذكره في أخبار البلدة في المصادر النجدية.
+        </p>
+      </div>
+
+      <div class="card">
+        <span class="label">قاضٍ شرعي</span>
+        <h3><a href="people/abdulrahman-bin-ahmad-alangari.html">عبد الرحمن بن أحمد العنقري</a></h3>
+        <p>
+          قاضٍ شرعي من أسرة العنقري، وتضم صفحته وثائق وسيرة مختصرة ومصادر.
+        </p>
+      </div>
+
     </div>
   </section>
 
-  <section class="section-box">
+  <section>
     <h2>صفحات الوقائع والأحداث</h2>
-    <p>
-      روابط مباشرة إلى الوقائع المنشورة في الأرشيف، مرتبة حسب السنوات الهجرية الواردة في المصادر.
-    </p>
 
-    <div class="card">
-      <span class="label">سنة 1095هـ</span>
-      <h3><a href="events/huraymila-raid-on-tharmada-1095h.html">غارة أهل حريملاء على أهل ثرمداء سنة 1095هـ</a></h3>
-      <p>
-        خبر تاريخي يذكر غارة أهل حريملاء على أهل ثرمداء، وما ترتب عليها من مقتل عدد من أهل ثرمداء.
-      </p>
-    </div>
+    <div class="grid">
 
-    <div class="card">
-      <span class="label">سنة 1119هـ</span>
-      <h3><a href="events/alangari-raid-on-wuthayfiyah-1119h.html">غارة العناقر أهل ثرمداء على وثيفية سنة 1119هـ</a></h3>
-      <p>
-        واقعة يذكر فيها المصدر أن العناقر أهل ثرمداء أغاروا على وثيفية، وقتلوا من أهلها عدة رجال.
-      </p>
-    </div>
+      <div class="card">
+        <span class="label">1095هـ</span>
+        <h3><a href="events/huraymila-raid-on-tharmada-1095h.html">غارة أهل حريملاء على ثرمداء</a></h3>
+        <p>
+          خبر ورد في خزانة التواريخ النجدية عن غارة أهل حريملاء على أهل ثرمداء.
+        </p>
+      </div>
 
-    <div class="card">
-      <span class="label">سنة 1124هـ</span>
-      <h3><a href="events/plague-in-tharmada-1124h.html">وباء ثرمداء والقصب ورغبة والبير والعودة سنة 1124هـ</a></h3>
-      <p>
-        خبر وقوع وباء في ثرمداء وعدة بلدان أخرى، مات فيه خلق كثير، وارتبط ببداية سمدان القحط المشهور.
-      </p>
-    </div>
+      <div class="card">
+        <span class="label">1119هـ</span>
+        <h3><a href="events/alangari-raid-on-wuthayfiyah-1119h.html">غارة العناقر على وثيفية</a></h3>
+        <p>
+          خبر يذكر غارة العناقر أهل ثرمداء على وثيفية، كما ورد في مصادر نجد.
+        </p>
+      </div>
 
-    <div class="card">
-      <span class="label">سنة 1125هـ</span>
-      <h3><a href="events/al-ibrahim-thadiq-raid-on-al-nasser-tharmada-1125h.html">سطو آل إبراهيم العناقر وأهل ثادق على آل ناصر العناقر في ثرمداء سنة 1125هـ</a></h3>
-      <p>
-        خبر تاريخي يذكر سطو آل إبراهيم العناقر ومعهم أهل ثادق على آل ناصر العناقر في ثرمداء.
-      </p>
+      <div class="card">
+        <span class="label">1124هـ</span>
+        <h3><a href="events/plague-in-tharmada-1124h.html">وباء ثرمداء</a></h3>
+        <p>
+          صفحة توثق خبر الوباء الذي وقع في ثرمداء سنة 1124هـ كما ورد في المصادر.
+        </p>
+      </div>
+
+      <div class="card">
+        <span class="label">1125هـ</span>
+        <h3><a href="events/al-ibrahim-thadiq-raid-on-al-nasser-tharmada-1125h.html">آل إبراهيم وأهل ثادق على آل ناصر</a></h3>
+        <p>
+          خبر سطو آل إبراهيم العناقر وأهل ثادق على آل ناصر العناقر في ثرمداء.
+        </p>
+      </div>
+
     </div>
   </section>
 
-  <section class="section-box">
+  <section>
     <h2>أبرز المصادر المستخدمة</h2>
 
-    <div class="card">
-      <h3>خزانة التواريخ النجدية</h3>
-      <p>
-        من أبرز المصادر التي اعتمد عليها الأرشيف في توثيق أخبار ثرمداء والعناقر.
-        وهو من جمع وترتيب وتصحيح سماحة الشيخ عبدالله بن عبدالرحمن بن صالح آل بسام،
-        ويشتمل الجزء الثاني منه على <strong>تاريخ ابن عيسى</strong> للمؤرخ الشيخ إبراهيم بن صالح بن إبراهيم بن عيسى.
-      </p>
+    <p>
+      يعتمد الأرشيف على مصادر تاريخية نجدية، وعلى صور الصفحات والوثائق كلما أمكن، ومن أبرز المصادر:
+    </p>
+
+    <div class="quick-list">
+
+      <div class="quick-item">
+        <p><strong>خزانة التواريخ النجدية</strong></p>
+        <p>من المصادر الأساسية في أخبار ثرمداء والعناقر ورؤساء البلدة ووقائعها.</p>
+      </div>
+
+      <div class="quick-item">
+        <p><strong>تاريخ ابن عيسى</strong></p>
+        <p>مصدر مهم في أخبار نجد والوشم وبلدانها وأحداثها.</p>
+      </div>
+
+      <div class="quick-item">
+        <p><strong>تاريخ ابن لعبون</strong></p>
+        <p>يرد فيه ذكر العناقر وصلتهم بآل ناصر أهل ثرمداء.</p>
+      </div>
+
+      <div class="quick-item">
+        <p><strong>الوثائق والتراجم</strong></p>
+        <p>مثل تراجم القضاة والأعلام، والوثائق الرسمية، وصور الصفحات المعتمدة في الأرشيف.</p>
+      </div>
+
     </div>
 
-    <div class="card">
-      <h3>سوابق عنوان المجد في تاريخ نجد</h3>
-      <p>
-        من المصادر النجدية التي ورد فيها ذكر بعض رؤساء وأخبار ثرمداء،
-        ومن ذلك ما يتعلق بالأمير عبدالله بن إبراهيم بن خنيفر العنقري.
-      </p>
-    </div>
-
-    <div class="card">
-      <h3>التحقيق في علماء الحلوة وحوطة بني تميم ونعام والحريق</h3>
-      <p>
-        من المصادر التي وردت فيها ترجمة الشيخ القاضي عبدالرحمن بن أحمد العنقري.
-      </p>
-    </div>
+    <p>
+      للاطلاع على فهرس المصادر:
+      <a href="sources.html">انتقل إلى صفحة المصادر والمراجع</a>.
+    </p>
   </section>
 
-  <section class="note">
+  <section>
     <h2>تنبيه منهجي</h2>
+
     <p>
-      يعتمد هذا الأرشيف على عرض النصوص التاريخية مع صور صفحاتها، وبيانات مصادرها،
-      والتنبيه على مواضع ضبط الأسماء أو اختلاف الرسم عند الحاجة. وعند ورود صيغة قديمة
-      أو مضطربة لاسم بلد أو علم، يوضح الأرشيف الصيغة المشهورة دون تغيير مضمون الخبر التاريخي.
+      هذا الأرشيف في طور البناء، ويجري تطويره تدريجيًا بإضافة صفحات جديدة وصور مصادر ووثائق ونصوص
+      مفرغة. وقد روعي في تصميمه أن يكون واضحًا للقارئ، وسهل القراءة لمحركات البحث وأدوات الذكاء الاصطناعي.
+    </p>
+
+    <p>
+      عند وجود اختلاف في رسم أسماء البلدان أو الأشخاص في بعض المصادر، مثل ثرمدا وثرمداء، يضبط الأرشيف
+      الاسم بصيغته الأشهر والأوضح للقارئ، مع المحافظة على مضمون الخبر التاريخي.
     </p>
   </section>
 
-  <section class="section-box">
+  <section>
     <h2>روابط تقنية للفهرسة</h2>
+
     <p>
-      أُضيفت خريطة موقع وملف robots لتسهيل قراءة الأرشيف وفهرسته من محركات البحث وأدوات الذكاء الاصطناعي.
+      هذه الروابط تساعد محركات البحث على اكتشاف صفحات الموقع:
     </p>
 
-    <ul>
-      <li><a href="sitemap.xml">خريطة الموقع Sitemap</a></li>
-      <li><a href="robots.txt">ملف robots.txt</a></li>
-    </ul>
+    <p>
+      <a href="sitemap.xml">خريطة الموقع sitemap.xml</a>
+      |
+      <a href="robots.txt">ملف robots.txt</a>
+    </p>
+
+    <div class="keywords">
+      <strong>كلمات مفتاحية:</strong>
+      ثرمداء، تاريخ ثرمداء، العناقر، العنقري، نسب العنقري، نسب العناقر، العنقري وش يرجعون،
+      وش نسب العنقري، من هم العناقر، العناقر أهل ثرمداء، بني سعد، تميم، العنقري السعدي التميمي،
+      بلاد الوشم، إقليم اليمامة، نجد، آل معمر، آل أبو عليان، العيينة، بريدة، أمراء ثرمداء.
+    </div>
   </section>
 
 </main>
