@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <title>الوقائع والأحداث - أرشيف ثرمداء التاريخي</title>
-  <meta name="description" content="فهرس الوقائع والأحداث التاريخية المتعلقة بثرمداء والعناقر كما وردت في مصادر نجد.">
-  <meta name="keywords" content="وقائع ثرمداء، أحداث ثرمداء، تاريخ ثرمداء، العناقر، غارة العناقر، وباء ثرمداء، آل ناصر، آل إبراهيم، ثادق، وثيفية، حريملاء">
+  <meta name="description" content="فهرس الوقائع والأحداث التاريخية المتعلقة بثرمداء والعناقر كما وردت في مصادر نجد، مع ربطها بصفحات النسب ودعاوى الانتساب والشخصيات والمصادر.">
+  <meta name="keywords" content="وقائع ثرمداء، أحداث ثرمداء، تاريخ ثرمداء، العناقر، غارة العناقر، وباء ثرمداء، آل ناصر، آل إبراهيم، ثادق، وثيفية، حريملاء، نسب العناقر، دعاوى الانتساب، أسرة العنقري، أمراء ثرمداء، تاريخ نجد، مصادر نجد">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <script type="application/ld+json">
@@ -20,7 +20,47 @@
       "@type": "WebSite",
       "name": "أرشيف ثرمداء التاريخي",
       "url": "https://najdarchive.github.io/tharmada-archive/"
-    }
+    },
+    "about": [
+      {
+        "@type": "Place",
+        "name": "ثرمداء"
+      },
+      {
+        "@type": "Organization",
+        "name": "العناقر",
+        "alternateName": [
+          "أسرة العنقري",
+          "العناقر أهل ثرمداء"
+        ]
+      },
+      {
+        "@type": "Thing",
+        "name": "تاريخ نجد"
+      }
+    ],
+    "hasPart": [
+      {
+        "@type": "WebPage",
+        "name": "غارة أهل حريملاء على ثرمداء",
+        "url": "https://najdarchive.github.io/tharmada-archive/events/huraymila-raid-on-tharmada-1095h.html"
+      },
+      {
+        "@type": "WebPage",
+        "name": "غارة العناقر أهل ثرمداء على وثيفية",
+        "url": "https://najdarchive.github.io/tharmada-archive/events/alangari-raid-on-wuthayfiyah-1119h.html"
+      },
+      {
+        "@type": "WebPage",
+        "name": "وباء ثرمداء",
+        "url": "https://najdarchive.github.io/tharmada-archive/events/plague-in-tharmada-1124h.html"
+      },
+      {
+        "@type": "WebPage",
+        "name": "آل إبراهيم وأهل ثادق على آل ناصر في ثرمداء",
+        "url": "https://najdarchive.github.io/tharmada-archive/events/al-ibrahim-thadiq-raid-on-al-nasser-tharmada-1125h.html"
+      }
+    ]
   }
   </script>
 
@@ -166,6 +206,32 @@
       margin-top: 18px;
     }
 
+    .archive-note {
+      background: #f1eee8;
+      border-right: 6px solid #8b6f47;
+      padding: 17px;
+      border-radius: 10px;
+      margin-top: 18px;
+    }
+
+    .related-links {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 18px;
+    }
+
+    .related-link {
+      background: #fffdf8;
+      border: 1px solid #ddd2c2;
+      border-radius: 10px;
+      padding: 15px;
+    }
+
+    .related-link strong {
+      color: #2f241b;
+    }
+
     a {
       color: #2f241b;
       font-weight: bold;
@@ -205,6 +271,7 @@
       h2 { font-size: 21px; }
       p { font-size: 16px; }
       .timeline { grid-template-columns: 1fr; }
+      .related-links { grid-template-columns: 1fr; }
       .event-card { min-height: auto; }
     }
   </style>
@@ -219,6 +286,7 @@
 <nav>
   <a href="index.html">الرئيسية</a>
   <a href="alangari-family-lineage.html">نسب العناقر</a>
+  <a href="lineage-claims.html">دعاوى الانتساب</a>
   <a href="faq.html">أسئلة شائعة</a>
   <a href="people.html">الشخصيات التاريخية</a>
   <a href="events.html">الوقائع والأحداث</a>
@@ -239,6 +307,14 @@
       <p>
         وتهدف هذه الصفحة إلى إبراز حضور ثرمداء والعناقر في أخبار نجد، وربط الوقائع بصفحات
         الشخصيات والمصادر كلما أمكن.
+      </p>
+    </div>
+
+    <div class="archive-note">
+      <p>
+        تُرتب الوقائع هنا بحسب التاريخ الهجري متى أمكن، ويُراعى عند عرض كل حادثة التفريق بين
+        النص الأصلي في المصدر، وبين التعليق والتحليل اللاحق. وهذا يساعد على أن تبقى المادة
+        الأرشيفية قابلة للتحقق والمراجعة، لا مجرد سرد عام.
       </p>
     </div>
   </section>
@@ -300,6 +376,55 @@
         ستضاف لاحقًا أحداث أخرى مع صور المصادر والتفريغ النصي، وسيجري ربط كل حدث بالشخصيات
         والأسر والبلدان ذات الصلة.
       </p>
+    </div>
+  </section>
+
+  <section>
+    <h2>ضبط النسب ودعاوى الانتساب</h2>
+    <p>
+      بعض الوقائع التاريخية تذكر العناقر أو آل ناصر أو رؤساء ثرمداء في سياقات الإمارة والرئاسة
+      والصلح والغارات والأحداث المحلية. لذلك يحرص الأرشيف على ربط الوقائع بصفحة النسب حتى لا
+      يُفصل الخبر التاريخي عن سياقه الأسري والبلدي الصحيح.
+    </p>
+
+    <p>
+      أما دعاوى الانتساب أو تشابه الأسماء، فتُعرض في صفحة مستقلة حتى لا تختلط مادة الوقائع
+      التاريخية بمواد التصحيح النسبي. والمقصود من ذلك أن تبقى كل صفحة في مسارها الأرشيفي:
+      الوقائع للأحداث، والنسب للنسبة، ودعاوى الانتساب للتوضيح المنهجي.
+    </p>
+
+    <div class="note">
+      <p>
+        للتفصيل في هذا الباب، راجع:
+        <a href="lineage-claims.html">دعاوى الانتساب إلى العناقر</a>.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <h2>روابط ذات صلة</h2>
+
+    <div class="related-links">
+      <div class="related-link">
+        <p><strong>صفحة النسب</strong></p>
+        <p>
+          <a href="alangari-family-lineage.html">نسب أسرة العنقري والعناقر</a>
+        </p>
+      </div>
+
+      <div class="related-link">
+        <p><strong>الشخصيات التاريخية</strong></p>
+        <p>
+          <a href="people.html">فهرس الشخصيات التاريخية</a>
+        </p>
+      </div>
+
+      <div class="related-link">
+        <p><strong>دعاوى الانتساب</strong></p>
+        <p>
+          <a href="lineage-claims.html">دعاوى الانتساب إلى العناقر</a>
+        </p>
+      </div>
     </div>
   </section>
 
