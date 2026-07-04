@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <title>الوثائق التاريخية - أرشيف ثرمداء التاريخي</title>
-  <meta name="description" content="قسم الوثائق التاريخية في أرشيف ثرمداء، ويضم صور الوثائق والسجلات والمراسلات المتعلقة بثرمداء والعناقر وأسرة العنقري.">
-  <meta name="keywords" content="وثائق ثرمداء، وثائق العناقر، وثائق العنقري، أرشيف ثرمداء، صور الوثائق، وثائق تاريخية نجدية">
+  <meta name="description" content="قسم الوثائق التاريخية في أرشيف ثرمداء، ويضم صور الوثائق والسجلات والمراسلات وصفحات المصادر المتعلقة بثرمداء والعناقر وأسرة العنقري ودعاوى الانتساب.">
+  <meta name="keywords" content="وثائق ثرمداء، وثائق العناقر، وثائق العنقري، أرشيف ثرمداء، صور الوثائق، وثائق تاريخية نجدية، صور المصادر، وثائق النسب، دعاوى الانتساب، أسرة العنقري، العناقر أهل ثرمداء">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <script type="application/ld+json">
@@ -14,13 +14,31 @@
     "@id": "https://najdarchive.github.io/tharmada-archive/documents.html",
     "url": "https://najdarchive.github.io/tharmada-archive/documents.html",
     "name": "الوثائق التاريخية",
-    "description": "قسم الوثائق التاريخية في أرشيف ثرمداء.",
+    "description": "قسم الوثائق التاريخية في أرشيف ثرمداء، ويضم الوثائق والصور وصفحات المصادر المتعلقة بثرمداء والعناقر وأسرة العنقري.",
     "inLanguage": "ar",
     "isPartOf": {
       "@type": "WebSite",
       "name": "أرشيف ثرمداء التاريخي",
       "url": "https://najdarchive.github.io/tharmada-archive/"
-    }
+    },
+    "about": [
+      {
+        "@type": "Place",
+        "name": "ثرمداء"
+      },
+      {
+        "@type": "Organization",
+        "name": "العناقر",
+        "alternateName": [
+          "أسرة العنقري",
+          "العناقر أهل ثرمداء"
+        ]
+      },
+      {
+        "@type": "Thing",
+        "name": "الوثائق التاريخية"
+      }
+    ]
   }
   </script>
 
@@ -122,6 +140,14 @@
       margin-top: 18px;
     }
 
+    .archive-note {
+      background: #f1eee8;
+      border-right: 6px solid #8b6f47;
+      padding: 17px;
+      border-radius: 10px;
+      margin-top: 18px;
+    }
+
     .grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
@@ -166,6 +192,33 @@
       margin-top: 18px;
     }
 
+    .related-links {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 18px;
+    }
+
+    .related-link {
+      background: #fffdf8;
+      border: 1px solid #ddd2c2;
+      border-radius: 10px;
+      padding: 15px;
+    }
+
+    .related-link strong {
+      color: #2f241b;
+    }
+
+    ul {
+      padding-right: 25px;
+    }
+
+    li {
+      margin-bottom: 8px;
+      font-size: 17px;
+    }
+
     a {
       color: #2f241b;
       font-weight: bold;
@@ -203,8 +256,9 @@
       }
 
       h2 { font-size: 21px; }
-      p { font-size: 16px; }
+      p, li { font-size: 16px; }
       .grid { grid-template-columns: 1fr; }
+      .related-links { grid-template-columns: 1fr; }
       .card { min-height: auto; }
     }
   </style>
@@ -219,6 +273,7 @@
 <nav>
   <a href="index.html">الرئيسية</a>
   <a href="alangari-family-lineage.html">نسب العناقر</a>
+  <a href="lineage-claims.html">دعاوى الانتساب</a>
   <a href="faq.html">أسئلة شائعة</a>
   <a href="people.html">الشخصيات التاريخية</a>
   <a href="events.html">الوقائع والأحداث</a>
@@ -239,6 +294,14 @@
       <p>
         هذا القسم في طور البناء، وستضاف إليه الوثائق تباعًا مع بيانات كل وثيقة ووصفها
         وتاريخها ومصدرها كلما توفرت المعلومات.
+      </p>
+    </div>
+
+    <div class="archive-note">
+      <p>
+        تُعرض الوثائق في هذا الأرشيف بوصفها مادة توثيقية قابلة للمراجعة، ولذلك يُحرص على الجمع
+        بين صورة الوثيقة أو الصفحة، وبياناتها، والتفريغ النصي عند الحاجة، ثم ربطها بصفحة النسب
+        أو الشخصيات أو الوقائع أو دعاوى الانتساب بحسب موضوعها.
       </p>
     </div>
   </section>
@@ -274,12 +337,36 @@
 
       <div class="card">
         <span class="label">مصدر تاريخي</span>
+        <h3>صور صفحات تاريخ ابن لعبون</h3>
+        <p>
+          صور الغلاف والصفحات المتعلقة بذكر العناقر وآل ناصر أهل ثرمداء، وذكر ثرمداء والوشم
+          في كتاب تاريخ حمد بن محمد بن لعبون.
+        </p>
+        <p>
+          <a href="alangari-family-lineage.html">الانتقال إلى صفحة نسب العناقر</a>
+        </p>
+      </div>
+
+      <div class="card">
+        <span class="label">مصدر تاريخي</span>
         <h3>صور صفحات خزانة التواريخ النجدية</h3>
         <p>
           صور صفحات تتعلق بأخبار ثرمداء والعناقر ورؤساء البلدة ووقائعها في المصادر النجدية.
         </p>
         <p>
           <a href="events.html">الانتقال إلى الوقائع والأحداث</a>
+        </p>
+      </div>
+
+      <div class="card">
+        <span class="label">صحافة موثقة</span>
+        <h3>مواد صحفية متعلقة بدعاوى الانتساب</h3>
+        <p>
+          صور مواد منشورة في الصحف، مثل المواد المتعلقة بدعاوى الانتساب إلى أسرة العنقري
+          والردود المنشورة عليها، وتُعرض في صفحة مستقلة بصياغة منهجية ومحترمة.
+        </p>
+        <p>
+          <a href="lineage-claims.html">الانتقال إلى صفحة دعاوى الانتساب</a>
         </p>
       </div>
 
@@ -306,11 +393,62 @@
       وربطها بالصفحة المناسبة داخل الأرشيف.
     </p>
 
+    <ul>
+      <li>توضع صور الكتب والمصادر المطبوعة غالبًا في مجلد <strong>images/books</strong> أو <strong>images/pages</strong>.</li>
+      <li>توضع صور المواد الصحفية في مجلد <strong>images/newspapers</strong>.</li>
+      <li>توضع الوثائق الشخصية أو الرسمية في مجلد مناسب بحسب نوع الوثيقة إذا أُنشئ لاحقًا.</li>
+      <li>يفضل أن يكون لكل صورة اسم إنجليزي واضح، لتجنب مشكلات الروابط في GitHub Pages.</li>
+    </ul>
+
     <div class="note">
       <p>
         وجود صورة المصدر مع التفريغ النصي والتعليق المختصر يزيد من قوة التوثيق، ويساعد القارئ
         على التحقق من النص وفهم دلالته التاريخية.
       </p>
+    </div>
+  </section>
+
+  <section>
+    <h2>الوثائق ودعاوى الانتساب</h2>
+
+    <p>
+      إذا تعلقت الوثيقة بدعوى انتساب أو رد منشور عليها، فإن الأرشيف يعرضها في سياقها التوثيقي
+      دون طعن في الأشخاص أو الأسر. فالمقصود من هذا القسم حفظ المادة، وبيان مصدرها، وتوضيح دلالتها،
+      مع الفصل بين الاحترام الاجتماعي للأسر وبين إثبات النسب تاريخيًا.
+    </p>
+
+    <div class="note">
+      <p>
+        للتفصيل في هذا الباب، راجع:
+        <a href="lineage-claims.html">دعاوى الانتساب إلى العناقر</a>.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <h2>روابط ذات صلة</h2>
+
+    <div class="related-links">
+      <div class="related-link">
+        <p><strong>صفحة النسب</strong></p>
+        <p>
+          <a href="alangari-family-lineage.html">نسب أسرة العنقري والعناقر</a>
+        </p>
+      </div>
+
+      <div class="related-link">
+        <p><strong>دعاوى الانتساب</strong></p>
+        <p>
+          <a href="lineage-claims.html">دعاوى الانتساب إلى العناقر</a>
+        </p>
+      </div>
+
+      <div class="related-link">
+        <p><strong>المصادر والمراجع</strong></p>
+        <p>
+          <a href="sources.html">فهرس المصادر والمراجع</a>
+        </p>
+      </div>
     </div>
   </section>
 
