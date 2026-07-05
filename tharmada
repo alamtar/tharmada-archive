@@ -1,1 +1,694 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <title>ثرمداء - أرشيف ثرمداء التاريخي</title>
+  <meta name="description" content="صفحة جامعة عن ثرمداء في أرشيف ثرمداء التاريخي، تجمع ذكرها في المصادر البلدانية والتاريخية، ومعالمها، وقصر العناقر، وآبارها، ومساجدها، وأمرائها، ووثائقها وصورها.">
+  <meta name="keywords" content="ثرمداء، تاريخ ثرمداء، أرشيف ثرمداء، معجم البلدان، ياقوت الحموي، قصر العناقر، آبار ثرمداء، مساجد ثرمداء، العناقر، أسرة العنقري، أمراء ثرمداء، الوشم، نجد، وثائق ثرمداء">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "@id": "https://najdarchive.github.io/tharmada-archive/tharmada.html",
+    "url": "https://najdarchive.github.io/tharmada-archive/tharmada.html",
+    "name": "ثرمداء",
+    "description": "صفحة جامعة عن ثرمداء في أرشيف ثرمداء التاريخي، تشمل ذكرها في المصادر البلدانية والتاريخية، ومعالمها، ووثائقها، وصلتها بالعناقر.",
+    "inLanguage": "ar",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "أرشيف ثرمداء التاريخي",
+      "url": "https://najdarchive.github.io/tharmada-archive/"
+    },
+    "about": {
+      "@type": "Place",
+      "name": "ثرمداء",
+      "description": "بلدة تاريخية في إقليم الوشم بنجد، ارتبط تاريخها بالعناقر وأسرة العنقري وبعدد من المصادر التاريخية والبلدانية."
+    },
+    "mentions": [
+      {
+        "@type": "Book",
+        "name": "معجم البلدان"
+      },
+      {
+        "@type": "Person",
+        "name": "ياقوت الحموي"
+      },
+      {
+        "@type": "Organization",
+        "name": "العناقر"
+      },
+      {
+        "@type": "LandmarksOrHistoricalBuildings",
+        "name": "قصر العناقر"
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Tahoma, Arial, sans-serif;
+      line-height: 1.9;
+      margin: 0;
+      background: #f7f4ee;
+      color: #222;
+    }
+
+    header {
+      background: linear-gradient(135deg, #2f241b, #4a3829);
+      color: white;
+      padding: 44px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      color: white;
+      margin: 0 0 12px;
+      font-size: 36px;
+      line-height: 1.5;
+    }
+
+    header p {
+      margin: 6px auto;
+      font-size: 18px;
+      max-width: 920px;
+    }
+
+    nav {
+      background: #e7dccb;
+      padding: 12px;
+      text-align: center;
+      border-bottom: 1px solid #d8cbb7;
+    }
+
+    nav a {
+      display: inline-block;
+      margin: 5px 8px;
+      color: #2f241b;
+      text-decoration: none;
+      font-weight: bold;
+      background: #fffdf8;
+      padding: 7px 12px;
+      border-radius: 8px;
+      border: 1px solid #d8cbb7;
+      font-size: 15px;
+    }
+
+    nav a:hover {
+      background: #f1eee8;
+      text-decoration: none;
+    }
+
+    main {
+      max-width: 1120px;
+      margin: 26px auto;
+      padding: 0 18px;
+    }
+
+    section {
+      background: white;
+      padding: 26px;
+      border-radius: 12px;
+      margin-bottom: 22px;
+      border: 1px solid #e2d8c9;
+    }
+
+    h1, h2, h3 {
+      color: #2f241b;
+      line-height: 1.6;
+    }
+
+    h2 {
+      margin-top: 0;
+      font-size: 25px;
+      border-bottom: 2px solid #e7dccb;
+      padding-bottom: 8px;
+    }
+
+    h3 {
+      font-size: 20px;
+      margin-top: 18px;
+      margin-bottom: 8px;
+    }
+
+    p {
+      margin: 10px 0;
+      font-size: 17px;
+    }
+
+    ul {
+      padding-right: 25px;
+    }
+
+    li {
+      margin-bottom: 8px;
+      font-size: 17px;
+    }
+
+    a {
+      color: #2f241b;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .intro {
+      background: #f1eee8;
+      border-right: 6px solid #8b6f47;
+      padding: 18px;
+      border-radius: 10px;
+      margin-top: 18px;
+    }
+
+    .note {
+      background: #fff8e8;
+      border-right: 6px solid #c59b3b;
+      padding: 17px;
+      border-radius: 10px;
+      margin-top: 18px;
+    }
+
+    .source-box {
+      background: #f1eee8;
+      border-right: 6px solid #8b6f47;
+      padding: 18px;
+      border-radius: 10px;
+      margin: 20px 0;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-top: 18px;
+    }
+
+    .card {
+      background: #fffdf8;
+      border: 1px solid #ddd2c2;
+      padding: 18px;
+      border-radius: 12px;
+      min-height: 170px;
+    }
+
+    .card h3 {
+      margin-bottom: 8px;
+      font-size: 20px;
+    }
+
+    .card p {
+      font-size: 16px;
+      color: #333;
+    }
+
+    .label {
+      display: inline-block;
+      background: #e7dccb;
+      color: #2f241b;
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 13px;
+      margin-bottom: 10px;
+      font-weight: bold;
+    }
+
+    .quote-box {
+      background: #fffdf8;
+      border: 1px solid #ddd;
+      padding: 18px;
+      margin: 20px 0;
+      border-radius: 8px;
+      font-size: 18px;
+      white-space: pre-line;
+    }
+
+    .document-box {
+      background: #fffdf8;
+      border: 1px solid #ddd;
+      padding: 18px;
+      margin: 25px 0;
+      border-radius: 8px;
+      text-align: center;
+    }
+
+    img.document {
+      max-width: 100%;
+      height: auto;
+      border: 1px solid #ccc;
+      margin: 15px auto;
+      display: block;
+      border-radius: 6px;
+      background: white;
+    }
+
+    .caption {
+      color: #555;
+      font-size: 15px;
+      text-align: center;
+      margin-top: 8px;
+    }
+
+    .related-links {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 18px;
+    }
+
+    .related-link {
+      background: #fffdf8;
+      border: 1px solid #ddd2c2;
+      border-radius: 10px;
+      padding: 15px;
+    }
+
+    .related-link strong {
+      color: #2f241b;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #666;
+      font-size: 15px;
+    }
+
+    @media (max-width: 850px) {
+      header {
+        padding: 32px 16px;
+      }
+
+      header h1 {
+        font-size: 28px;
+      }
+
+      header p {
+        font-size: 16px;
+      }
+
+      nav a {
+        display: block;
+        margin: 7px auto;
+        max-width: 330px;
+      }
+
+      main {
+        margin: 18px auto;
+        padding: 0 12px;
+      }
+
+      section {
+        padding: 19px;
+        margin-bottom: 16px;
+      }
+
+      h2 {
+        font-size: 21px;
+      }
+
+      h3 {
+        font-size: 18px;
+      }
+
+      p,
+      li {
+        font-size: 16px;
+      }
+
+      .grid,
+      .related-links {
+        grid-template-columns: 1fr;
+      }
+
+      .card {
+        min-height: auto;
+      }
+
+      .quote-box {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>ثرمداء</h1>
+  <p>صفحة جامعة لتاريخ ثرمداء ومصادرها ومعالمها ووثائقها، ضمن أرشيف ثرمداء التاريخي.</p>
+</header>
+
+<nav>
+  <a href="index.html">الرئيسية</a>
+  <a href="tharmada.html">ثرمداء</a>
+  <a href="alangari-family-lineage.html">نسب العناقر</a>
+  <a href="lineage-claims.html">دعاوى الانتساب</a>
+  <a href="faq.html">أسئلة شائعة</a>
+  <a href="people.html">الشخصيات التاريخية</a>
+  <a href="events.html">الوقائع والأحداث</a>
+  <a href="documents.html">الوثائق التاريخية</a>
+  <a href="sources.html">المصادر والمراجع</a>
+</nav>
+
+<main>
+
+  <section>
+    <h2>تمهيد</h2>
+
+    <div class="intro">
+      <p>
+        ثرمداء بلدة تاريخية من بلدان الوشم في نجد، وترد في عدد من المصادر البلدانية والتاريخية
+        والنجدية. وتهدف هذه الصفحة إلى جمع ما يتعلق بثرمداء في موضع واحد، بحيث تكون مدخلًا شاملًا
+        للباحث والقارئ إلى تاريخ البلدة ومصادرها ومعالمها ووثائقها.
+      </p>
+
+      <p>
+        وتضم هذه الصفحة مواد متعددة، منها ذكر ثرمداء في المصادر البلدانية، وذكرها في المصادر النجدية،
+        وأخبار أمرائها ورؤسائها، ومعالمها مثل قصر العناقر، والآبار، والمساجد، والمواضع، إضافة إلى
+        الصور والوثائق والمواد الأرشيفية التي تخدم تاريخ البلدة.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <h2>أقسام صفحة ثرمداء</h2>
+
+    <div class="grid">
+
+      <div class="card">
+        <span class="label">مصادر بلدانية</span>
+        <h3>ذكر ثرمداء في معجم البلدان</h3>
+        <p>
+          توثيق ذكر ثرمداء في معجم البلدان لياقوت الحموي، مع صورة الغلاف، وترجمة المؤلف،
+          وصفحة ذكر ثرمداء من المجلد الثاني.
+        </p>
+        <p>
+          <a href="#mujam-al-buldan">الانتقال إلى القسم</a>
+        </p>
+      </div>
+
+      <div class="card">
+        <span class="label">تاريخ نجدي</span>
+        <h3>ثرمداء في المصادر النجدية</h3>
+        <p>
+          أخبار ثرمداء في خزانة التواريخ النجدية وتاريخ ابن عيسى وسوابق عنوان المجد وغيرها
+          من مصادر تاريخ نجد.
+        </p>
+        <p>
+          <a href="events.html">عرض الوقائع والأحداث</a>
+        </p>
+      </div>
+
+      <div class="card">
+        <span class="label">أمراء ورؤساء</span>
+        <h3>أمراء ورؤساء ثرمداء</h3>
+        <p>
+          صفحات توثيقية عن عدد من رؤساء ثرمداء من العناقر، مثل عبد الله بن إبراهيم،
+          وريمان بن إبراهيم، وبداح بن بشر، وإبراهيم بن سليمان.
+        </p>
+        <p>
+          <a href="people.html">عرض فهرس الشخصيات</a>
+        </p>
+      </div>
+
+      <div class="card">
+        <span class="label">معلم تاريخي</span>
+        <h3>قصر العناقر</h3>
+        <p>
+          قصر العناقر من المعالم التاريخية البارزة في ثرمداء، ويرتبط بتاريخ الأسرة والرئاسة المحلية
+          في البلدة.
+        </p>
+        <p>
+          <a href="#qasr-al-anaqir">الانتقال إلى القسم</a>
+        </p>
+      </div>
+
+      <div class="card">
+        <span class="label">معالم ومواضع</span>
+        <h3>آبار ومساجد ومواضع ثرمداء</h3>
+        <p>
+          قسم مخصص لما سيضاف لاحقًا من الآبار والمساجد والمواضع والمعالم المرتبطة بثرمداء.
+        </p>
+        <p>
+          <a href="#landmarks">الانتقال إلى القسم</a>
+        </p>
+      </div>
+
+      <div class="card">
+        <span class="label">وثائق وصور</span>
+        <h3>وثائق وصور ثرمداء</h3>
+        <p>
+          صور الصفحات، والوثائق، والمصادر المطبوعة، والمواد الأرشيفية المتعلقة بتاريخ ثرمداء.
+        </p>
+        <p>
+          <a href="documents.html">عرض الوثائق التاريخية</a>
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="mujam-al-buldan">
+    <h2>ذكر ثرمداء في معجم البلدان</h2>
+
+    <p>
+      يُعد <strong>معجم البلدان</strong> لياقوت الحموي من أشهر المصادر البلدانية والجغرافية
+      في التراث العربي، وهو من المراجع المهمة في ضبط أسماء البلدان والمواضع. وتأتي أهمية ذكر
+      ثرمداء فيه من كونه شاهدًا بلدانيًا مبكرًا على اسم البلدة ضمن مصادر الجغرافيا والبلدان.
+    </p>
+
+    <div class="source-box">
+      <h3>بيانات المصدر</h3>
+      <p><strong>اسم الكتاب:</strong> معجم البلدان</p>
+      <p><strong>المؤلف:</strong> الشيخ الإمام شهاب الدين أبو عبد الله ياقوت بن عبد الله الحموي الرومي البغدادي</p>
+      <p><strong>الطبعة:</strong> 1397هـ / 1977م</p>
+      <p><strong>الناشر:</strong> دار صادر، بيروت</p>
+      <p><strong>المجلد الأول:</strong> صفحة 6، وفيها ترجمة المؤلف</p>
+      <p><strong>المجلد الثاني:</strong> صفحة 76، وفيها ذكر ثرمداء</p>
+    </div>
+
+    <h3>ترجمة المؤلف كما وردت في المجلد الأول، صفحة 6</h3>
+
+    <div class="quote-box">ترجمة المؤلف رحمه الله
+هو الشيخ الإمام شهاب الدين أبو عبدالله ياقوت بن عبدالله الحموي الرومي البغدادي ، ولا يُعلم شيء عن تاريخ مولده ، وكل ما يُعرف عنه أنه أخذ، وهو حدث ، أسيراً من بلاد الروم ، وحُمِل إلى بغداد مع غيره من الأسرى فبيع فيها، فاشتراه تاجر اسمه عسكر الحموي، فنُسب إليه وقيل له ياقوت الحموي.
+وكان الذي اشتراه جاهلاً بالخط، فوضعه في الكتّاب ليتعلم فينتفع به في ضبط اعماله التجارية، فقرأ ياقوت شيئاً من النحو و اللغة، ثم احتاج اليه مولاه، فأخذ يشغله بالأسفار في متاجره. ولم يمض زمن حتى أعتقه وأقصاه عنه. فطفق ياقوت يكسب رزقة بنسخ الكتب، فاستفاد بالمطالعة علماً.
+ولم يلبث مولاه عسكر أن عطف عليه فأعاده وعهد إليه بتجارة سافر بها، ولما عاد وجد مولاه قد مات، فأخذ من تركته ما يمكّنه من الاتجار.
+ثم سافر إلى حلب، وجعل يتنقل من بلد إلى آخر ، حتى استقر في خوارزم، فمكث فيها إلى أن أغار عليها جنكيزخان سلطان المغول سنة 616هـ (1219م) ، فانهزم ياقوت إلى الموصل لا يحمل شيئاً من ماله، ثم سار إلى حلب وأقام في ظاهرها إلى أن مات سنة 626هـ (1228م).
+وقد استفاد برحلاته الكثيرة فوائد جغرافية عديدة سنّت له تأليف هذا الكتاب الذي لا يُعد معجماً جغرافياً فقط، وإنما هو أيضاً كتاب تاريخ وأدب، ومرجع من أعظم المراجع التي يمكن الاعتماد عليها.</div>
+
+    <div class="note">
+      <p>
+        تُعرض ترجمة المؤلف هنا لأنها تفيد في التعريف بالمصدر ومكانته، وتوضح طبيعة كتاب
+        <strong>معجم البلدان</strong> بوصفه مرجعًا جغرافيًا وتاريخيًا وأدبيًا في أسماء البلدان والمواضع.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <h2>صور معجم البلدان</h2>
+
+    <div class="document-box">
+      <h3>صورة غلاف معجم البلدان</h3>
+      <img class="document" src="images/books/mujam-al-buldan-cover.png" alt="غلاف كتاب معجم البلدان لياقوت الحموي">
+      <div class="caption">غلاف كتاب معجم البلدان لياقوت الحموي، طبعة دار صادر، بيروت.</div>
+    </div>
+
+    <div class="document-box">
+      <h3>صورة صفحة ترجمة المؤلف</h3>
+      <img class="document" src="images/pages/mujam-al-buldan-vol-1-page-6-author-biography.png" alt="صفحة 6 من المجلد الأول من معجم البلدان وفيها ترجمة ياقوت الحموي">
+      <div class="caption">المجلد الأول، صفحة 6، وفيها ترجمة ياقوت الحموي مؤلف معجم البلدان.</div>
+    </div>
+
+    <div class="document-box">
+      <h3>صورة صفحة ذكر ثرمداء</h3>
+      <img class="document" src="images/pages/mujam-al-buldan-vol-2-page-76-tharmada.png" alt="صفحة 76 من المجلد الثاني من معجم البلدان وفيها ذكر ثرمداء">
+      <div class="caption">المجلد الثاني، صفحة 76، وفيها ذكر ثرمداء في معجم البلدان.</div>
+    </div>
+  </section>
+
+  <section class="note">
+    <h2>تعليق توثيقي على ذكر ثرمداء في معجم البلدان</h2>
+
+    <p>
+      يمثل ورود ثرمداء في معجم البلدان شاهدًا بلدانيًا مهمًا؛ لأن الكتاب من المراجع المشهورة
+      في ضبط أسماء البلدان والمواضع. ومثل هذه النصوص تساعد في تتبع اسم البلدة في المصادر القديمة،
+      وربطها بالسياق الجغرافي والتاريخي العام.
+    </p>
+
+    <p>
+      وتُعرض صورة الصفحة مع صورة الغلاف وبيانات الطبعة حتى يستطيع القارئ التحقق من المصدر،
+      ومعرفة المجلد والصفحة والطبعة التي اعتمد عليها الأرشيف.
+    </p>
+  </section>
+
+  <section>
+    <h2>ثرمداء في المصادر النجدية</h2>
+
+    <p>
+      ترد ثرمداء في عدد من مصادر تاريخ نجد، ومن أبرزها خزانة التواريخ النجدية وتاريخ ابن عيسى
+      وسوابق عنوان المجد، وفيها أخبار عن رؤساء البلدة ووقائعها وأحداثها في القرون المتقدمة.
+    </p>
+
+    <p>
+      ومن الأخبار التي جُمعت في الأرشيف أخبار عدد من رؤساء ثرمداء من العناقر، مثل:
+      عبد الله بن إبراهيم بن خنيفر العنقري، وريمان بن إبراهيم بن خنيفر العنقري،
+      وبداح بن بشر بن ناصر العنقري، وإبراهيم بن سليمان العنقري.
+    </p>
+
+    <div class="note">
+      <p>
+        للاطلاع على الوقائع المرتبطة بثرمداء، راجع:
+        <a href="events.html">الوقائع والأحداث</a>.
+      </p>
+    </div>
+  </section>
+
+  <section id="qasr-al-anaqir">
+    <h2>قصر العناقر</h2>
+
+    <p>
+      قصر العناقر من المعالم التاريخية البارزة في ثرمداء، ويرتبط بتاريخ الرئاسة المحلية للعناقر
+      في البلدة. وسيُفرد له في الأرشيف قسم أو صفحة خاصة تشمل بيانات القصر وصوره ووثائقه
+      وما يرد عنه في المصادر.
+    </p>
+
+    <p>
+      ويُعد القصر من المواد المهمة في ربط التاريخ العمراني بتاريخ الأسرة والبلدة؛ لأنه يمثل شاهدًا
+      مكانيًا على الحضور التاريخي للعناقر في ثرمداء.
+    </p>
+  </section>
+
+  <section id="landmarks">
+    <h2>آبار ومساجد ومواضع ثرمداء</h2>
+
+    <p>
+      سيُضاف إلى هذه الصفحة لاحقًا ما يتعلق بآبار ثرمداء ومساجدها ومواضعها ومعالمها، مع صورها
+      وأسمائها وما يتوفر عنها من نصوص أو روايات أو وثائق.
+    </p>
+
+    <div class="grid">
+
+      <div class="card">
+        <span class="label">قيد الإضافة</span>
+        <h3>آبار ثرمداء</h3>
+        <p>
+          قسم مخصص لتوثيق الآبار القديمة وأسمائها ومواقعها وما يتصل بها من أخبار.
+        </p>
+      </div>
+
+      <div class="card">
+        <span class="label">قيد الإضافة</span>
+        <h3>مساجد ثرمداء</h3>
+        <p>
+          قسم مخصص لتوثيق المساجد القديمة في ثرمداء، وصورها، وما يرد عنها في المصادر.
+        </p>
+      </div>
+
+      <div class="card">
+        <span class="label">قيد الإضافة</span>
+        <h3>المواضع والمعالم</h3>
+        <p>
+          قسم مخصص للأماكن والمعالم والمواضع المرتبطة بتاريخ البلدة.
+        </p>
+      </div>
+
+      <div class="card">
+        <span class="label">قيد الإضافة</span>
+        <h3>الصور والخرائط</h3>
+        <p>
+          قسم مخصص للصور القديمة والخرائط واللقطات الجوية أو التوثيقية المتعلقة بثرمداء.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <section>
+    <h2>صلة ثرمداء بالعناقر وأسرة العنقري</h2>
+
+    <p>
+      ترتبط ثرمداء بتاريخ العناقر وأسرة العنقري ارتباطًا وثيقًا، وترد في المصادر بوصفها دارًا
+      لأعلام من العناقر ورؤسائهم. ولهذا جعل الأرشيف صفحة خاصة لنسب العناقر، وصفحات أخرى
+      للشخصيات والوقائع والوثائق المتعلقة بالبلدة والأسرة.
+    </p>
+
+    <p>
+      ويُراعى في الأرشيف الفصل بين تاريخ البلدة العام، وتاريخ الأسرة، ودعاوى الانتساب؛ حتى تبقى
+      المادة مرتبة وواضحة، ويستطيع القارئ الرجوع لكل باب في موضعه المناسب.
+    </p>
+  </section>
+
+  <section>
+    <h2>روابط ذات صلة</h2>
+
+    <div class="related-links">
+      <div class="related-link">
+        <p><strong>نسب العناقر</strong></p>
+        <p>
+          <a href="alangari-family-lineage.html">نسب أسرة العنقري والعناقر</a>
+        </p>
+      </div>
+
+      <div class="related-link">
+        <p><strong>الشخصيات التاريخية</strong></p>
+        <p>
+          <a href="people.html">أمراء ورؤساء وأعلام ثرمداء</a>
+        </p>
+      </div>
+
+      <div class="related-link">
+        <p><strong>الوقائع والأحداث</strong></p>
+        <p>
+          <a href="events.html">أحداث ثرمداء في المصادر النجدية</a>
+        </p>
+      </div>
+
+      <div class="related-link">
+        <p><strong>الوثائق التاريخية</strong></p>
+        <p>
+          <a href="documents.html">وثائق وصور ومصادر ثرمداء</a>
+        </p>
+      </div>
+
+      <div class="related-link">
+        <p><strong>المصادر والمراجع</strong></p>
+        <p>
+          <a href="sources.html">فهرس مصادر ثرمداء والعناقر</a>
+        </p>
+      </div>
+
+      <div class="related-link">
+        <p><strong>دعاوى الانتساب</strong></p>
+        <p>
+          <a href="lineage-claims.html">منهج التعامل مع دعاوى الانتساب</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>كلمات مفتاحية</h2>
+    <p>
+      ثرمداء، تاريخ ثرمداء، بلدة ثرمداء، الوشم، نجد، معجم البلدان، ياقوت الحموي،
+      دار صادر، ذكر ثرمداء في معجم البلدان، قصر العناقر، آبار ثرمداء، مساجد ثرمداء،
+      أمراء ثرمداء، رؤساء ثرمداء، العناقر، أسرة العنقري، وثائق ثرمداء، مصادر ثرمداء،
+      تاريخ نجد، خزانة التواريخ النجدية، تاريخ ابن عيسى، سوابق عنوان المجد.
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  <p>أرشيف ثرمداء التاريخي</p>
+</footer>
+
+</body>
+</html>
